@@ -1,0 +1,714 @@
+{
+  "errors": {
+    "blind": {
+      "n": 100,
+      "agreement": 0.51,
+      "kappa": 0.31811856387419984,
+      "kappa_ci": [
+        0.19229247119200724,
+        0.4519461711276567
+      ],
+      "boot_undefined": 0,
+      "table": {
+        "rows (coder 1)": [
+          "One side only",
+          "Friendly to the losing side",
+          "Tough on the winning side",
+          "No discernible tone",
+          "Signal misread",
+          "Other"
+        ],
+        "cols (coder 2)": [
+          "One side only",
+          "Friendly to the losing side",
+          "Tough on the winning side",
+          "No discernible tone",
+          "Signal misread",
+          "Other"
+        ],
+        "counts": [
+          [
+            3,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            19,
+            1,
+            4,
+            0
+          ],
+          [
+            1,
+            0,
+            15,
+            3,
+            11,
+            0
+          ],
+          [
+            0,
+            1,
+            4,
+            4,
+            26,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            1,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "final": {
+      "n": 102,
+      "agreement": 0.5686274509803921,
+      "kappa": 0.4043795620437956,
+      "kappa_ci": [
+        0.26576899167031576,
+        0.5336457553468525
+      ],
+      "boot_undefined": 0,
+      "table": {
+        "rows (coder 1)": [
+          "One side only",
+          "Friendly to the losing side",
+          "Tough on the winning side",
+          "No discernible tone",
+          "Signal misread",
+          "Other"
+        ],
+        "cols (coder 2)": [
+          "One side only",
+          "Friendly to the losing side",
+          "Tough on the winning side",
+          "No discernible tone",
+          "Signal misread",
+          "Other"
+        ],
+        "counts": [
+          [
+            3,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            18,
+            3,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            15,
+            6,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            6,
+            3,
+            26,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ]
+        ]
+      }
+    },
+    "claude_vs_coder1": {
+      "n": 102,
+      "agreement": 0.5784313725490197,
+      "kappa": 0.4169879037617972,
+      "kappa_ci": [
+        0.29826380369215977,
+        0.5330470770780759
+      ],
+      "boot_undefined": 0,
+      "table": {
+        "rows (coder 1)": [
+          "One side only",
+          "Friendly to the losing side",
+          "Tough on the winning side",
+          "No discernible tone",
+          "Signal misread",
+          "Other"
+        ],
+        "cols (coder 2)": [
+          "One side only",
+          "Friendly to the losing side",
+          "Tough on the winning side",
+          "No discernible tone",
+          "Signal misread",
+          "Other"
+        ],
+        "counts": [
+          [
+            3,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            19,
+            1,
+            5,
+            0
+          ],
+          [
+            0,
+            0,
+            14,
+            3,
+            14,
+            0
+          ],
+          [
+            0,
+            0,
+            5,
+            0,
+            29,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ]
+        ]
+      }
+    }
+  },
+  "addressee": {
+    "final": {
+      "n_annotated": 100,
+      "labels": {
+        "petitioner": 61,
+        "respondent": 39
+      },
+      "all": {
+        "n_clear": 100,
+        "correct": 100,
+        "accuracy": 1.0,
+        "ci": [
+          0.9630051925239981,
+          0.9999999999999999
+        ],
+        "unclear_or_other": 0
+      },
+      "after advocate switch": {
+        "n_clear": 50,
+        "correct": 50,
+        "accuracy": 1.0,
+        "ci": [
+          0.9286499658256813,
+          1.0
+        ],
+        "unclear_or_other": 0
+      },
+      "random": {
+        "n_clear": 50,
+        "correct": 50,
+        "accuracy": 1.0,
+        "ci": [
+          0.9286499658256813,
+          1.0
+        ],
+        "unclear_or_other": 0
+      }
+    },
+    "blind": {
+      "n_annotated": 98,
+      "labels": {
+        "petitioner": 61,
+        "respondent": 37
+      },
+      "all": {
+        "n_clear": 98,
+        "correct": 96,
+        "accuracy": 0.9795918367346939,
+        "ci": [
+          0.9286164917311492,
+          0.9943855035242277
+        ],
+        "unclear_or_other": 0
+      },
+      "after advocate switch": {
+        "n_clear": 49,
+        "correct": 48,
+        "accuracy": 0.9795918367346939,
+        "ci": [
+          0.8930623153224584,
+          0.9963884204614692
+        ],
+        "unclear_or_other": 0
+      },
+      "random": {
+        "n_clear": 49,
+        "correct": 48,
+        "accuracy": 0.9795918367346939,
+        "ci": [
+          0.8930623153224584,
+          0.9963884204614692
+        ],
+        "unclear_or_other": 0
+      }
+    },
+    "claude": {
+      "n_annotated": 100,
+      "labels": {
+        "petitioner": 61,
+        "respondent": 39
+      },
+      "all": {
+        "n_clear": 100,
+        "correct": 100,
+        "accuracy": 1.0,
+        "ci": [
+          0.9630051925239981,
+          0.9999999999999999
+        ],
+        "unclear_or_other": 0
+      },
+      "after advocate switch": {
+        "n_clear": 50,
+        "correct": 50,
+        "accuracy": 1.0,
+        "ci": [
+          0.9286499658256813,
+          1.0
+        ],
+        "unclear_or_other": 0
+      },
+      "random": {
+        "n_clear": 50,
+        "correct": 50,
+        "accuracy": 1.0,
+        "ci": [
+          0.9286499658256813,
+          1.0
+        ],
+        "unclear_or_other": 0
+      }
+    }
+  },
+  "misaligned": {
+    "blind": {
+      "n": 40,
+      "agreement": 0.55,
+      "kappa": 0.4074074074074075,
+      "kappa_ci": [
+        0.23663805391023407,
+        0.5865722024309864
+      ],
+      "boot_undefined": 0,
+      "table": {
+        "rows (coder 1)": [
+          "Tone points to the vote",
+          "Tough on the winning side",
+          "Hard on both sides",
+          "No discernible tone",
+          "Other"
+        ],
+        "cols (coder 2)": [
+          "Tone points to the vote",
+          "Tough on the winning side",
+          "Hard on both sides",
+          "No discernible tone",
+          "Other"
+        ],
+        "counts": [
+          [
+            7,
+            1,
+            3,
+            4,
+            0
+          ],
+          [
+            0,
+            6,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            9,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            1,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "final": {
+      "n": 40,
+      "agreement": 0.675,
+      "kappa": 0.566305254378649,
+      "kappa_ci": [
+        0.37904682757623936,
+        0.7539704788295037
+      ],
+      "boot_undefined": 0,
+      "table": {
+        "rows (coder 1)": [
+          "Tone points to the vote",
+          "Tough on the winning side",
+          "Hard on both sides",
+          "No discernible tone",
+          "Other"
+        ],
+        "cols (coder 2)": [
+          "Tone points to the vote",
+          "Tough on the winning side",
+          "Hard on both sides",
+          "No discernible tone",
+          "Other"
+        ],
+        "counts": [
+          [
+            10,
+            0,
+            1,
+            4,
+            0
+          ],
+          [
+            0,
+            6,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            3,
+            9,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            1,
+            0,
+            2
+          ]
+        ]
+      }
+    },
+    "claude_vs_coder1": {
+      "n": 40,
+      "agreement": 0.75,
+      "kappa": 0.658703071672355,
+      "kappa_ci": [
+        0.45066570107514903,
+        0.8247189993722286
+      ],
+      "boot_undefined": 0,
+      "table": {
+        "rows (coder 1)": [
+          "Tone points to the vote",
+          "Tough on the winning side",
+          "Hard on both sides",
+          "No discernible tone",
+          "Other"
+        ],
+        "cols (coder 2)": [
+          "Tone points to the vote",
+          "Tough on the winning side",
+          "Hard on both sides",
+          "No discernible tone",
+          "Other"
+        ],
+        "counts": [
+          [
+            13,
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            4,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            3,
+            9,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            4
+          ]
+        ]
+      }
+    }
+  },
+  "claude_errors": {
+    "blind": {
+      "n": 24,
+      "agreement": 0.875,
+      "kappa": 0.5714285714285714,
+      "kappa_ci": [
+        0.0,
+        1.0
+      ],
+      "boot_undefined": 6,
+      "table": {
+        "rows (coder 1)": [
+          "Friendly to the losing side",
+          "Tough on the winning side",
+          "No discernible tone",
+          "Other"
+        ],
+        "cols (coder 2)": [
+          "Friendly to the losing side",
+          "Tough on the winning side",
+          "No discernible tone",
+          "Other"
+        ],
+        "counts": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            19,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "final": {
+      "n": 24,
+      "agreement": 0.875,
+      "kappa": 0.5714285714285714,
+      "kappa_ci": [
+        0.0,
+        1.0
+      ],
+      "boot_undefined": 6,
+      "table": {
+        "rows (coder 1)": [
+          "Friendly to the losing side",
+          "Tough on the winning side",
+          "No discernible tone",
+          "Other"
+        ],
+        "cols (coder 2)": [
+          "Friendly to the losing side",
+          "Tough on the winning side",
+          "No discernible tone",
+          "Other"
+        ],
+        "counts": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            19,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "claude_vs_coder1": {
+      "n": 24,
+      "agreement": 0.625,
+      "kappa": 0.0,
+      "kappa_ci": [
+        -0.1186440677966103,
+        0.19999999999999984
+      ],
+      "boot_undefined": 0,
+      "table": {
+        "rows (coder 1)": [
+          "Friendly to the losing side",
+          "Tough on the winning side",
+          "No discernible tone",
+          "Other"
+        ],
+        "cols (coder 2)": [
+          "Friendly to the losing side",
+          "Tough on the winning side",
+          "No discernible tone",
+          "Other"
+        ],
+        "counts": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            15,
+            0,
+            2
+          ],
+          [
+            0,
+            3,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "counts": {
+      "coder1": {
+        "One side only": 24,
+        "Little text": 2,
+        "Friendly to the losing side": 0,
+        "Tough on the winning side": 20,
+        "No discernible tone": 4,
+        "Signal misread": 0,
+        "Other": 0
+      },
+      "coder2_blind": {
+        "One side only": 24,
+        "Little text": 2,
+        "Friendly to the losing side": 1,
+        "Tough on the winning side": 20,
+        "No discernible tone": 2,
+        "Signal misread": 0,
+        "Other": 1
+      }
+    }
+  }
+}

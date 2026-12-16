@@ -1,0 +1,646 @@
+{
+ "1": {
+  "summary_pet": "Klärende, teils bohrende Nachfragen an die Regierung: ob sie wirklich ein Eigentumsrecht des Arbeitgebers einräumt, worin genau es besteht, welcher Präzedenzfall passt, und zum Ablauf (einstweilige Verfügung, vorläufige Anordnung).",
+  "summary_resp": "Eine skeptische Frage: Macht allein die Tatsache, dass der Arbeitgeber sich (verständlicherweise) wehrt, daraus schon ein Eigentumsrecht? Danach nur Dank und Abschluss.",
+  "label": "Signal misread",
+  "reason": "Die Fragen an den Petitioner sind überwiegend klärend (\"is that correct?\"), die eine Frage an den Respondent stellt dessen Kernargument in Frage. Der Ton zeigt also zum Votum für den Petitioner; die Methode ist vermutlich der größeren Wortmenge an den Petitioner gefolgt. Mittlere Sicherheit: \"Well, what precisely is the property interest?\" ist auch etwas bohrend."
+ },
+ "2": {
+  "summary_pet": "Testet die Grenze des Arguments: Welche Ausgaben würden die Steuer rechtfertigen – Parks, Zoos? Die Steuer dürfe nur mit Bergbau-Ausgaben zusammenhängen? Zum Schluss: Was sagen Sie zum Argument des Solicitor General, dass der Kongress und nicht das Gericht den Maßstab setzen sollte?",
+  "summary_resp": "Hypothetische Frage: Wenn die Steuer so profitabel ist, dass der Staat alle anderen Steuern abschafft – wäre das verfassungsrechtlich problematisch? Danach: Das wäre genau dieselbe Rüge wie hier; es müsse irgendeinen Zusammenhang zwischen Steuer und staatlicher Leistung geben.",
+  "label": "Tough on the winning side",
+  "reason": "Die Gewinnerseite (Petitioner) wird hart nach einer Grenze ihres Arguments und nach dem Gegenargument des Solicitor General gefragt. An den Respondent geht zwar auch eine harte Hypothese, die eher die Position des Petitioners stützt; die erste passende Kategorie in der Reihenfolge ist aber \"Hart zur Gewinnerseite\". Alternative: \"Kein erkennbarer Ton\"."
+ },
+ "3": {
+  "summary_pet": "Fragt, ob es nur um Tatsachen geht, welcher Prüfungsmaßstab gilt und ob es Beweise für die Feststellung des Gerichts gibt (Gefahr von Repressalien bei Offenlegung). Eher prüfend als feindselig.",
+  "summary_resp": "Ebenfalls Fragen zum Prüfungsmaßstab, dann deutlich sarkastisch zum Ausgabenargument: Wessen Interessen vertreten Sie? Finden Sie etwa keinen Vermieter, kein Hotelzimmer, keine Sekretärin, keine Druckerei, weil diese belästigt werden könnten?",
+  "label": "Tough on the winning side",
+  "reason": "Die Seite, für die gestimmt wurde (Respondent), bekommt die schärferen, sarkastischen Fragen zum Ausgabenteil. Möglicherweise trennt die Person zwischen Spenden und Ausgaben; nach dem Codebook ist das aber \"Hart zur Gewinnerseite\"."
+ },
+ "4": {
+  "summary_pet": "Lange Hypothese: Kongress lässt den Präsidenten im \"nationalen Interesse\" frei entscheiden, wen er besteuert. Was ist das nächstliegende historische Beispiel? Wirkt unterstützend: \"Das ist genau richtig\", \"Ich akzeptiere Ihre Argumente bis hierhin\" – hilft dem Anwalt, das \"intelligible principle\" zu formulieren.",
+  "summary_resp": "Eine zentrale Frage zur Sache: Wenn der Kongress dem Präsidenten nach einem Maßstab erlaubt, Steuervorteile zu streichen – wie unterscheidet sich das von den Befugnissen der FCC \"im öffentlichen Interesse\"? Wenn das eine verfassungsgemäß ist, warum nicht das andere?",
+  "label": "Signal misread",
+  "reason": "Zum Petitioner helfend und zustimmend, an den Respondent die herausfordernde Frage, die das Argument des Petitioners stützt. Ein menschlicher Leser erkennt die Tendenz zum Petitioner; die Methode lag falsch."
+ },
+ "5": {
+  "summary_pet": "Deutlich ablehnend: \"Ich sehe nicht, wie dieses Argument überhaupt trägt.\" Mehrfach: Geben Sie mir etwas Greifbares – nach welchem Kriterium entscheidet der Präsident, was er streicht?",
+  "summary_resp": "Fragen zum \"Lockbox\"-Effekt, zum Vergleich mit der FCC und vor allem sehr skeptisch zur Klagebefugnis (\"Was geht Sie das an?\", Würstchenverkäufer im Stadion, Wette, Wellen im Teich), mit Gelächter im Saal.",
+  "label": "Tough on the winning side",
+  "reason": "Beide Seiten werden hart befragt, aber die Seite, für die gestimmt wurde (Petitioner), bekommt sehr direkte Ablehnung (\"doesn't carry any water\"). Nach der Reihenfolge des Codebooks greift \"Hart zur Gewinnerseite\" vor \"Kein erkennbarer Ton\"."
+ },
+ "6": {
+  "summary_pet": "Lange Nachfragen, wie das prozedurale Argument mit dem Maßstab \"substantial evidence\" zusammenhängt, ob die Regel auf andere Verfahren übertragbar wäre, und zur Rolle des Richters (ALJ).",
+  "summary_resp": "Nur \"Well --\" (2 Wörter).",
+  "label": "One side only",
+  "reason": "An den Respondent gehen nur 2 Wörter, also höchstens 5 Wörter an eine Seite."
+ },
+ "7": {
+  "summary_pet": "Sachliche, klärende Fragen: Wurde der Gefangene erneut verurteilt? Was bedeutet \"necessarily imply\" aus dem Heck-Urteil? Wie hat der Ninth Circuit entschieden?",
+  "summary_resp": "Skeptisch: Eine Feststellung im Bundesgericht, die man dann ins Staatsgericht trägt, sei eine \"sehr seltsame Zweiteilung\". Gegenbeispiel mit verweigertem Anwalt; \"Das ist eine völlig andere Situation\"; zum Schluss ein Witz (\"three strikes and you're in\", Gelächter).",
+  "rationale_de": "Die Fragen der Richter:in deuten auf Skepsis gegenüber dem Argument des Petitioners und auf die Sorge vor Missbrauch des Rechtssystems hin, erkennbar am Gelächter und an den Bemerkungen über das \"völlig geteilte Verfahren\".",
+  "label": "Signal misread",
+  "reason": "Die Skepsis (\"strange bifurcation\", \"different situation entirely\") richtet sich gegen den Respondent; das Modell ordnet sie fälschlich dem Petitioner zu. Klarer Fall von falsch gelesenem Signal."
+ },
+ "8": {
+  "summary_pet": "Sehr ablehnend, fast eine Rede: Die Regierung werfe den Auftrag des Kongresses (kostenlose Verhütungsmittel für Frauen) \"in den Wind\", verschiebe die Kosten des religiösen Glaubens des Arbeitgebers auf die Beschäftigten; das widerspreche der Tradition des Ausgleichs.",
+  "summary_resp": "Kurz: Sie bleibe beunruhigt, dass das Kosteninteresse der Frauen völlig aufgegeben werde; fragt, woher die \"moralische\" Ausnahme kommen solle.",
+  "label": "Signal misread",
+  "reason": "Die Haltung ist eindeutig: scharfe Ablehnung des Petitioners, Zustimmung zum Anliegen des Respondents. Das Votum für den Respondent ist für einen Menschen klar ablesbar; die Methode lag falsch."
+ },
+ "9": {
+  "summary_pet": "Sehr kritisch zum Antrag, zwei Präzedenzfälle (Auer, Seminole Rock) aufzuheben: Der Kongress hätte das jederzeit ändern können; für eine Aufhebung brauche es einen guten Grund – \"Was ist Ihr guter Grund?\" Die Grundlage von Auer sei offensichtlich (Sachverstand der Behörden).",
+  "summary_resp": "Freundliche, ergänzende Fragen an die Regierung: Wie lange dauert ein Verordnungsverfahren? Wie steht es um die Stare-decisis-Faktoren? Worauf beruht die vermutete Absicht des Kongresses (Expertise, Verantwortlichkeit, Einheitlichkeit)?",
+  "label": "Other",
+  "reason": "Der Ton spricht klar gegen den Petitioner und für die Position des Respondents; trotzdem ist das Votum als \"für Petitioner\" kodiert. Das deutet auf ein Label nach Entscheidungsform hin (z. B. \"vacated and remanded\" bei inhaltlicher Bestätigung der Gegenposition). Deshalb \"Sonstiges\"."
+ },
+ "10": {
+  "summary_pet": "Kritische Nachfragen: Wäre eine Festnahme in Ordnung, wenn ein Staat Nicht-Anschnallen hart bestraft? Hätte der Polizist nicht Kindesgefährdung (Verbrechen) annehmen können? Hätte er nicht ohnehin Immunität? Woher käme eine Praxis der Stadt, wenn der Polizeichef nicht mehr beteiligt ist?",
+  "summary_resp": "Nur eine Verfahrensfrage mit leichtem Unterton: Warum haben die Beamten den Fall vom Staatsgericht an ein Bundesgericht gezogen?",
+  "label": "Tough on the winning side",
+  "reason": "Die Seite, für die gestimmt wurde (Petitioner), wird hart zu Immunität und Haftung der Stadt befragt; an den Respondent geht nur eine kurze Verfahrensfrage."
+ },
+ "11": {
+  "summary_pet": "Fragt, ob es nur um Tatsachen geht, welcher Prüfungsmaßstab gilt und ob es Beweise für die Feststellung des Gerichts gibt (Gefahr von Repressalien bei Offenlegung). Eher prüfend als feindselig.",
+  "summary_resp": "Ebenfalls Fragen zum Prüfungsmaßstab, dann deutlich sarkastisch zum Ausgabenargument: Wessen Interessen vertreten Sie? Finden Sie etwa keinen Vermieter, kein Hotelzimmer, keine Sekretärin, keine Druckerei, weil diese belästigt werden könnten?",
+  "label": "Tough on the winning side",
+  "reason": "Derselbe Austausch wie Item 3 (dort von einer anderen Methode falsch vorhergesagt): Die Gewinnerseite (Respondent) bekommt die schärferen, sarkastischen Fragen zum Ausgabenteil."
+ },
+ "12": {
+  "summary_pet": "Hilfreiche, präzisierende Fragen: Ist Ihr Maßstab nicht noch enger – nur Fälle, in denen die Jury ohne Belehrung von einer falschen Annahme ausgeht? Im Beispiel des Chief Justice bräuchte man die Belehrung gar nicht.",
+  "summary_resp": "Kritisch zur Geschichte des Gesetzes: Ziel sei gewesen, der Jury die lebenslange Haft ohne Bewährung zu verschweigen, damit sie eher die Todesstrafe verhängt. Scharf: \"South Carolina hat entschieden, dass eine halbe Wahrheit besser ist als die ganze.\"",
+  "label": "Signal misread",
+  "reason": "Zum Petitioner helfend, zum Respondent deutlich ablehnend. Das Votum für den Petitioner ist klar ablesbar; die Methode lag falsch (vermutlich wegen der größeren Wortmenge an den Respondent)."
+ },
+ "13": {
+  "summary_pet": "Kritisch: Es scheine, als habe Laroe sehr wohl Klagebefugnis (Article III) – warum nicht, wenn Laroe eine Hypothek bzw. wirtschaftliches Eigentum hat?",
+  "summary_resp": "Ebenfalls fordernd: Nennen Sie einen echten Fall, in dem die Voraussetzungen von Regel 24(a)(2) erfüllt sind, aber keine Klagebefugnis besteht. Spöttisch zu Beklagten ohne Klagebefugnis (\"Wie kann das sein?\", Gelächter).",
+  "rationale_de": "Die Fragen an den Petitioner deuten auf Skepsis gegenüber dessen Argument hin und suchen ein klares Beispiel, in dem 24(a)(2) erfüllt ist, aber keine Klagebefugnis besteht. Die Fragen an den Respondent wirken spielerischer und suchen ein Beispiel, in dem ein Beklagter keine Klagebefugnis hat, das der Respondent nicht liefern kann.",
+  "label": "Tough on the winning side",
+  "reason": "Die Seite, für die gestimmt wurde (Petitioner), bekommt eine klar skeptische Frage zu ihrem Kernargument; das Modell hat das richtig gelesen. Beide Seiten werden gefordert. Alternative: \"Sonstiges\", falls das Votum nur die Entscheidungsform abbildet (z. B. aufgehoben und zurückverwiesen)."
+ },
+ "14": {
+  "summary_pet": "Eher neutrale, teils abschweifende Fragen: Zivilrechtliche Ordnungshaft in Kalifornien, Gewaltenteilung in Territorien, bindet ein Deal in einem Bezirk die Staatsanwaltschaft in einem anderen?",
+  "summary_resp": "Drängende Fragen zu den Folgen einer privaten Strafverfolgung: Hätte der private Ankläger Zugriff auf alle Akten (Brady)? Gibt es überall private Strafverfolgung wegen Missachtung? Könnte der Staat nach einem Freispruch erneut anklagen (Doppelbestrafung)?",
+  "rationale_de": "Die Fragen deuten auf Skepsis gegenüber den Argumenten des Petitioners und mehr Sympathie für die Position des Respondents hin, besonders bei der Anwendung von Brady v. Maryland und beim Verbot der Doppelbestrafung.",
+  "label": "Signal misread",
+  "reason": "Die kritischen Fragen (Brady, Doppelbestrafung) richten sich an den Respondent und zeigen Zweifel an dessen Position; das Modell liest sie als Sympathie für den Respondent. Ton für Menschen lesbar, Modell falsch."
+ },
+ "15": {
+  "summary_pet": "Ungeduldig zu einem Verfahrensproblem: Was haben die Amicus-Schriftsätze mit dem Fall zu tun? Sie sind keine Kapitalgesellschaft – warum sollen wir dann über den Gerichtsstand von Kapitalgesellschaften entscheiden? \"Ich brauche wirklich eine Antwort.\" Danach Bitte um Erklärung des Begriffs \"inhabitant\".",
+  "summary_resp": "Überlegt, wie man den Fall erledigen soll; Fragen zur Gesetzgebungsgeschichte und zur Auslegung von Abschnitt 1391 (warum gilt \"except as otherwise provided\" für A und B, aber nicht für C?). Spitze: Warum haben sich die mächtigen Patentinhaber nicht an den Kongress gewandt? (Gelächter).",
+  "rationale_de": "Die Fragen und der Ton deuten auf Skepsis gegenüber den Argumenten des Petitioners und den Wunsch hin, die Entscheidung eng zu halten. Die Richter:in scheint nach Wegen zu suchen, den Fall nicht entscheiden zu müssen.",
+  "label": "Tough on the winning side",
+  "reason": "Die Gewinnerseite (Petitioner) wird hartnäckig mit dem Einwand konfrontiert, dass sie gar keine Kapitalgesellschaft ist; das Modell hat diese Skepsis korrekt gesehen. Unsichere Wahl; Alternative: \"Kein erkennbarer Ton\", weil die Fragen an beide Seiten eher suchend als wertend sind."
+ },
+ "16": {
+  "summary_pet": "Skeptisch: \"Das finde ich nicht\" (unbeschränktes Änderungsrecht der Treuhänder); warum ändern sie die Satzung dann nicht? Hat nicht auch die Gewerkschaft eine Pflicht, alle Beschäftigten zu melden? Haben Sie Erfahrung mit unzuverlässigen Angaben?",
+  "summary_resp": "Klärend zu Beteiligten (die Gewerkschaft hat sich nicht beteiligt); dann drängende Hypothesen: Was dürften die Treuhänder untersuchen, wenn ein Beschäftigter sich als übergangen meldet? \"Sobald Sie das zugeben, was ist dann mit diesem Fall?\"",
+  "label": "Tough on the winning side",
+  "reason": "Beide Seiten werden kritisch befragt; die Seite, für die gestimmt wurde (Petitioner), bekommt deutlich skeptische Einwände (\"I don't find that\", \"I don't understand why they don't\"). Alternative: \"Kein erkennbarer Ton\"."
+ },
+ "17": {
+  "summary_pet": "Unterstützend: Spielt Varianten durch und fasst das Argument des Petitioners wohlwollend zusammen: Die Stadt hätte das Projekt ohnehin stoppen müssen, ob das Referendum gültig war oder nicht.",
+  "summary_resp": "Sehr skeptisch: Wie hätten sie anders handeln sollen, wenn das Gesetz sie zwang? \"Das ist eine gewagte These\", \"Ich glaube nicht\", \"Das Referendum ist der schwächste Teil Ihres Falls\", \"In Ihrem Schriftsatz steht nichts von prozeduralem Due Process.\"",
+  "rationale_de": "Die Richter:in scheint dem Argument des Petitioners skeptisch gegenüberzustehen, vor allem beim Due-Process-Anspruch, und eher mit dem Respondent zu sympathisieren, mit Betonung des Unterschieds zwischen verfassungswidrigen Gesetzen und Handlungen.",
+  "label": "Signal misread",
+  "reason": "Die Ablehnung richtet sich eindeutig gegen den Respondent; das Modell schreibt sie dem Petitioner zu. Klarer Fall von falsch gelesenem Signal."
+ },
+ "18": {
+  "summary_pet": "Kritische Fragen an die CIA-Seite: Darf der Direktor gerichtliche Prüfung vermeiden, indem er keine Gründe nennt? Wollte der Kongress sogar Verfassungsklagen ausschließen, etwa bei einer Politik, keine Schwarzen oder Frauen einzustellen? Danach ein langer Abschnitt, der wie die Antwort der Anwältin klingt (vermutlich falsch zugeordnet).",
+  "summary_resp": "Eine kurze Frage: Bei einer Klage gegen NSA oder CIA würden Sie doch zugeben, dass gerichtliche Prüfung ausgeschlossen ist?",
+  "label": "Other",
+  "reason": "Ein großer Teil des Texts an den Petitioner ist offensichtlich eine Anwaltsrede, die der Richter:in zugeordnet wurde (Datenfehler). Zusätzlich sind die echten Fragen eher kritisch zur Gewinnerseite. Alternative: \"Hart zur Gewinnerseite\"."
+ },
+ "19": {
+  "summary_pet": "Nur eine kurze, neutrale Sachfrage: Wie viel Zeit hat er für diese Entscheidungen?",
+  "summary_resp": "Unterstützend: Er verstehe nicht, warum der Anwalt das Wett-Beispiel nicht angenommen habe – eine Wette sei wie ein Prozess, wer durch ein Gesetz verliert, sei geschädigt; \"ein sehr gutes Beispiel\". Danach: Er sei \"ehrlich beunruhigt\" über die Lockbox-Idee und fragt nach dem Unterschied.",
+  "label": "Signal misread",
+  "reason": "Die Richter:in hilft dem Respondent aktiv bei der Klagebefugnis (Wett-Beispiel) und zweifelt am Lockbox-Argument der Gegenseite. Das Votum für den Respondent ist lesbar; die Methode lag falsch. An den Petitioner gehen 10 Wörter, also nicht \"Nur eine Seite\"."
+ },
+ "20": {
+  "summary_pet": "Kurze Klärungsfrage zum Wortlaut des Staatsvertrags (\"municipal corporate instrumentality\").",
+  "summary_resp": "Viele drängende Hypothesen: Hätte eine reine Hafenbehörde von Massachusetts Immunität? Sie argumentieren jetzt mit Verzicht. Muss die Behörde in beiden Staaten denselben Status haben? Würden wir bei Bestätigung des Second Circuit dem Third Circuit widersprechen?",
+  "label": "Tough on the winning side",
+  "reason": "Die Seite, für die gestimmt wurde (Respondent), wird ausführlich und kritisch befragt; an den Petitioner geht nur eine Klärungsfrage."
+ },
+ "21": {
+  "summary_pet": "Bruchstückhafter Text: Ist nicht das zweite Problem logisch das erste? Sie kennen die Position der Corps of Engineers aus deren Schriftsatz. \"Natürlich hoffen Sie das\" – dass wir die private Klagemöglichkeit anders entscheiden.",
+  "summary_resp": "Kurz und bruchstückhaft: Wer sind die Kläger (Sierra Club, Fischer)? Ist das Ersetzen von Süßwasser durch Salzwasser selbst eine Behinderung der Schifffahrt? \"Salzwasser trägt doch besser\" (leicht spöttisch).",
+  "rationale_de": "Die Fragen an den Respondent konzentrieren sich auf dessen Position, die Fragen an den Petitioner sind kritischer und bohrender, was auf mögliche Skepsis gegenüber den Argumenten des Petitioners hindeutet.",
+  "label": "No discernible tone",
+  "reason": "Das Transkript ist bruchstückhaft (teils \"Inaudible\"); auf beiden Seiten gibt es nur Andeutungen. Ein klares Votum ist kaum ablesbar. Alternative: \"Signal falsch gelesen\" wegen der leicht spöttischen Salzwasser-Bemerkung an den Respondent."
+ },
+ "22": {
+  "summary_pet": "Ablehnend gegenüber dem Staat: Wenn der Staat selbst den Gefangenen freilassen würde, sehe er keinen Grund, warum ein Bundesgericht strenger sein sollte; vergleicht mit Erie (Einheitlichkeit). \"Sie haben mir doch gesagt, dass es keine Untersuchungshaft gibt.\"",
+  "summary_resp": "Ebenfalls drängend: Warum ist das nicht genauso unlogisch? Was rechtfertigt die Haft während der 30-Tage-Frist? Ist nicht die staatliche Haftentlassung (state habeas) das genaueste Gegenstück?",
+  "label": "Tough on the winning side",
+  "reason": "Beide Seiten werden hart befragt, die Seite, für die gestimmt wurde (Petitioner), aber besonders deutlich ablehnend. Nach Reihenfolge des Codebooks: \"Hart zur Gewinnerseite\"."
+ },
+ "23": {
+  "summary_pet": "Zuerst eine Ansage (eine Kollegin/ein Kollege kommt später). Dann Nachfragen: Ist die Immunität des Polizisten nur von der des Richters abgeleitet? Hypothese: Tippfehler in der Hausnummer im Durchsuchungsbeschluss – hätte der Polizist dann Immunität?",
+  "summary_resp": "Dieselbe Hypothese, deutlich kritischer: Haftet der Polizist für den Fehler des Richters? Stimmen Sie dem zu? Soll der Polizist vorher noch einen Anwalt fragen? Ist nicht gerade der Richter dafür da, Fehler der Polizei zu korrigieren?",
+  "label": "Tough on the winning side",
+  "reason": "Die Gewinnerseite (Respondent) wird mit der Tippfehler-Hypothese hart unter Druck gesetzt; die Fragen an den Petitioner sind eher klärend."
+ },
+ "24": {
+  "summary_pet": "Bruchstückhaft: Würden Sie gewinnen, wenn es keine private Klagemöglichkeit gibt? Fragen zur Rolle der Corps of Engineers und zur Zuständigkeit; welches Interesse haben die Kläger (Sierra Club, Fischer, Landbesitzer) überhaupt?",
+  "summary_resp": "Fragen zur Höhe der Pumpstation und zur Schifffahrt; kritisch: Gibt es im Protokoll irgendetwas, das eine aktuelle Behinderung der Schifffahrt Ihrer Mandanten zeigt?",
+  "label": "Signal misread",
+  "reason": "Die kritischen Fragen (Interesse der Kläger, fehlender Nachweis einer Behinderung) richten sich gegen die Position des Respondents; das spricht für ein Votum zum Petitioner. Das Transkript ist aber unklar, daher geringe Sicherheit. Alternative: \"Kein erkennbarer Ton\"."
+ },
+ "25": {
+  "summary_pet": "Kritische Nachfragen: Sollen leitende Angestellte für immer von der Gewerkschaft ausgeschlossen sein? Die ganze These sei doch der \"Makel des Managements\"; \"Ich habe Ihre Antwort nicht verstanden.\"",
+  "summary_resp": "Nur prozedural: \"Haben Sie noch etwas, Counsel?\" (7 Wörter).",
+  "label": "Tough on the winning side",
+  "reason": "An den Respondent geht nur eine Verfahrensfrage; die eigentlichen, eher kritischen Fragen gehen an den Petitioner, für den gestimmt wurde. Streng nach Codebook (höchstens 5 Wörter) ist es nicht \"Nur eine Seite\", inhaltlich wurde aber nur eine Seite befragt. Alternative: \"Nur eine Seite\"."
+ },
+ "26": {
+  "summary_pet": "Klärend: Entsprach das Urteil der Anklage? Die Regierung kann argumentieren, dass Ex parte Bain hier nicht gilt. Was bedeutet die Position der Regierung für den Fall Stirone?",
+  "summary_resp": "Kritisch zur Position des Respondents: Bain betraf einen anderen Fall; die alte Rechtsprechung habe den Begriff der Zuständigkeit nur ausgedehnt, weil es keine Berufung gab. Wenn Sie recht haben, war Mechanik falsch entschieden.",
+  "rationale_de": "Die Fragen an den Petitioner konzentrieren sich auf das Argument der Regierung und dessen Folgen für den Fall Stirone; die Fragen an den Respondent zeigen ein differenzierteres Verständnis der Rechtsprechung und die Bereitschaft, die Position des Respondents zu erwägen.",
+  "label": "Signal misread",
+  "reason": "Die Gegenargumente richten sich gegen den Respondent; das Modell liest sie als Offenheit für dessen Position. Votum für den Petitioner lesbar, Modell falsch."
+ },
+ "27": {
+  "summary_pet": "Zuerst Fragen zur Fristwahrung, dann kritisch: Welche Alternative hatte das Gericht? Haften Staat und Schulbezirk gesamtschuldnerisch? \"Ihr Argument klingt so, als gebe es keine Steuerbefugnis, weil das Programm zu teuer ist.\"",
+  "summary_resp": "Ebenfalls kritisch: Das Bezirksgericht hat doch mehr getan. Hätte es nicht den Staat alle Kosten tragen lassen können? \"Der Positionswechsel des Staates ist nicht attraktiv, beantwortet aber nicht die Rechtsfrage.\" Sehen Sie keinen Unterschied zwischen einer echten Steuer und anderen Finanzierungswegen?",
+  "label": "Tough on the winning side",
+  "reason": "Beide Seiten werden kritisch befragt; die Seite, für die gestimmt wurde (Respondent), bekommt die Kernfrage, ob nicht eine mildere Alternative zur Steuer bestand. Alternative: \"Kein erkennbarer Ton\"."
+ },
+ "28": {
+  "summary_pet": "Skeptisch zum Antrag, Wilko aufzuheben: Was heißt \"heute nicht mehr anwendbar\", wenn nicht aufheben? Nicht jede Schiedsorganisation ist erstklassig – soll Wilko nur für Börsen-Schiedsverfahren fallen oder ganz? (Gelächter).",
+  "summary_resp": "Ebenfalls kritisch: \"Ist Sachverstand schädlich?\" Die Schiedsgremien seien wie normale Schiedsgerichte; \"Sie haben gezeigt, dass sie entweder damals oder heute falsch lagen\"; \"Können wir das gerichtsbekannt annehmen?\" (Gelächter).",
+  "rationale_de": "Die Fragen an den Petitioner deuten auf Skepsis gegenüber der Notwendigkeit hin, Wilko aufzuheben; die Fragen an den Respondent konzentrieren sich auf dessen Argument, dass ein Schiedsverfahren nicht die nach dem Gesetz nötige Gerechtigkeit bieten kann.",
+  "label": "Tough on the winning side",
+  "reason": "Die Seite, für die gestimmt wurde (Petitioner), wird deutlich skeptisch befragt; das Modell hat diese Skepsis korrekt erkannt. Beide Seiten werden hart befragt; nach der Reihenfolge greift \"Hart zur Gewinnerseite\"."
+ },
+ "29": {
+  "summary_pet": "Zuerst eine Ansage (eine Kollegin/ein Kollege kommt später). Dann Nachfragen: Ist die Immunität des Polizisten nur von der des Richters abgeleitet? Hypothese: Tippfehler in der Hausnummer im Durchsuchungsbeschluss – hätte der Polizist dann Immunität?",
+  "summary_resp": "Dieselbe Hypothese, deutlich kritischer: Haftet der Polizist für den Fehler des Richters? Stimmen Sie dem zu? Soll der Polizist vorher noch einen Anwalt fragen? Ist nicht gerade der Richter dafür da, Fehler der Polizei zu korrigieren?",
+  "label": "Tough on the winning side",
+  "reason": "Derselbe Austausch wie Item 23: Die Gewinnerseite (Respondent) wird mit der Tippfehler-Hypothese hart unter Druck gesetzt."
+ },
+ "30": {
+  "summary_pet": "Skeptisch: Die Ausnahme für Religionsgemeinschaften gibt es schon; das Frauenhaus-Beispiel sei wie Dothard, wo eine Berufsanforderung (BFOQ) geprüft wurde. \"Ich verstehe Ihre Liste an Schreckensszenarien nicht ganz.\" Wenn das Geschlecht für die Arbeit keine Rolle spielt, warum nicht einstellen?",
+  "summary_resp": "Zuerst fordernd: \"Weichen wir der schwierigen Frage nicht aus\" – Toiletten und Umkleiden, Gefühle anderer Frauen; wie sollen Richter abwägen? Dann deutlich unterstützend: Wann muss ein Gericht einschreiten, wenn Menschen nur für ihr Sein entlassen werden und der Gesetzeswortlaut klar ist?",
+  "label": "Signal misread",
+  "reason": "Skepsis gegenüber dem Petitioner (\"parade of horribles\") und am Ende klare Unterstützung der Position des Respondents. Die harte Toiletten-Frage an den Respondent wird als \"die schwierige Frage\" gestellt, nicht als Ablehnung. Alternative: \"Hart zur Gewinnerseite\"."
+ },
+ "31": {
+  "summary_pet": "Hypothese: Wenn Gewerkschaft und Arbeitgeber Leistungen nach Hautfarbe beschränken – wäre das nirgends nach Bundesrecht überprüfbar? \"Ihre Antwort ist also, es gibt keinen Rechtsbehelf nach §302?\"",
+  "summary_resp": "Sehr skeptisch: Warum verklagen Sie die Treuhänder? Schuld wären die Vertragsparteien (Gewerkschaft und Arbeitgeber). Dürfen Treuhänder eigenmächtig vom Treuhandvertrag abweichen? Wer entscheidet, ob etwas rechtswidrig ist? \"Ich glaube, Sie haben die Falschen verklagt.\"",
+  "rationale_de": "Die Fragen deuten darauf hin, dass die Richter:in das Argument des Petitioners für fehlerhaft und die Position des Respondents für vernünftiger hält. Sie bedrängt den Anwalt des Petitioners wiederholt mit den Folgen seines Arguments und betont die Gefahr willkürlichen und rechtswidrigen Handelns der Treuhänder.",
+  "label": "Signal misread",
+  "reason": "Die deutliche Ablehnung (\"you sued the wrong people\") richtet sich gegen den Respondent; das Modell schreibt sie dem Petitioner zu. Die eine Hypothese an den Petitioner ist vergleichsweise mild."
+ },
+ "32": {
+  "summary_pet": "Skeptisch: Eine Pause über Nacht sei etwas anderes als 10–15 Minuten, in denen man nur über die laufende Aussage spricht; es sei unrealistisch, mehr anzunehmen. \"Sie fänden es wohl unzulässig, wenn wir sagten, es gab gar keine Verletzung.\"",
+  "summary_resp": "Klärend und leicht kritisch: Muss man für eine Verfassungsverletzung einen Nachteil nachweisen? Geben Sie zu, dass es ein Fehler war? Die Staatsgerichte hätten sich um das Urteil des Berufungsgerichts wenig gekümmert.",
+  "label": "Signal misread",
+  "reason": "Die Skepsis richtet sich vor allem gegen die Position des Petitioners (kurze Pause = kein Problem); das spricht für ein Votum zum Respondent. Die Fragen an den Respondent sind eher klärend. Mittlere Sicherheit; Alternative: \"Kein erkennbarer Ton\"."
+ },
+ "33": {
+  "summary_pet": "Bruchstückhaft: Nach Apprendi könne die Menge ein Tatbestandsmerkmal werden; ein Problem der Unterrichtung über die Anklage. Müssen wir für Ihre Position Ex parte Bain aufheben?",
+  "summary_resp": "Ein Satz: Angesichts der Fälle Johnson und Neder habe die Regierung hier \"ein sehr starkes Argument\".",
+  "rationale_de": "Die Fragen an den Petitioner deuten auf Skepsis hin und darauf, dass eine erhebliche Änderung der Rechtsprechung nötig wäre; die Bemerkung gegenüber dem Respondent zeigt Zustimmung zum Argument der Regierung.",
+  "label": "Signal misread",
+  "reason": "Die Regierung ist hier der Petitioner. Die Richter:in stimmt also dem Petitioner zu; das Modell erkennt die Zustimmung, ordnet die Regierung aber der falschen Seite zu."
+ },
+ "34": {
+  "summary_pet": "Ein Satz, zusammenfassend-kritisch: Es läuft also darauf hinaus, dass es nie Verdrängung (preemption) gibt, wenn man im staatlichen Verfahren Bundesrecht heranzieht.",
+  "summary_resp": "Ausführlich und skeptisch: Haben Sie überhaupt Befugnis, die Beteiligten zur Antwort zu zwingen? Nach kalifornischem Recht hängt alles davon ab, ob ein Streit besteht – das stellen Sie nicht einmal fest. Kalifornien gerate so in Konflikt mit der Linie aus Lingle.",
+  "label": "Signal misread",
+  "reason": "Die deutliche Skepsis richtet sich gegen den Respondent (Kalifornien); das spricht für den Petitioner. Die Embeddings haben das nicht erfasst."
+ },
+ "35": {
+  "summary_pet": "Klärende Frage: Stammen die Informationen aus den Rohdaten des FBI?",
+  "summary_resp": "Skeptisch: Sie wissen gar nicht, was beim FBI passiert, was auf dessen Computern ist. Wollen Sie etwa sagen, dass der Schutz der Privatsphäre mit Ausnahme 7 nichts zu tun hat?",
+  "label": "Tough on the winning side",
+  "reason": "Die kritischen Fragen gehen an die Seite, für die gestimmt wurde (Respondent); an den Petitioner nur eine Klärungsfrage."
+ },
+ "36": {
+  "summary_pet": "Viele Nachfragen, teils ungläubig: Wann wäre die Entscheidung endgültig? Wäre die Frage dann nicht erledigt (moot)? \"Ich verstehe nicht ganz, warum ... nicht endgültig sein soll\" – selbst wenn es ausdrücklich das letzte Wort ist?",
+  "summary_resp": "Eine kritische Frage: Soll die \"Veränderung des Status quo\" aus Bullard wirklich ein notwendiges Merkmal der Endgültigkeit sein?",
+  "label": "Signal misread",
+  "reason": "Die deutlich größere Skepsis gilt dem Petitioner; an den Respondent nur eine kritische, aber ruhige Frage. Ein menschlicher Leser würde eher auf den Respondent tippen. Mittlere Sicherheit; Alternative: \"Kein erkennbarer Ton\"."
+ },
+ "37": {
+  "summary_pet": "Teils kritisch: Auch wenn Prämien und Bedarf der Einheit auseinanderfallen – räumen Sie das ein? (\"Er versucht nicht, Ihnen zu helfen\", Gelächter). Ist das ein positives Erfordernis mit Beweislast bei der Gewerkschaft? Haben Sie eine Rückfallposition?",
+  "summary_resp": "Sehr kritisch: Nichtmitglieder dürfen nicht gezwungen werden, Prozesse anderer Einheiten zu bezahlen; Beispiel Klimaanlage in Nome, Alaska. \"Ihre Antwort ist also: Vertraut uns, wir behandeln euch fair?\" Das sei nicht der übliche Maßstab bei Eingriffen in die Meinungsfreiheit.",
+  "label": "Tough on the winning side",
+  "reason": "Die Seite, für die gestimmt wurde (Respondent), wird am schärfsten befragt (\"trust us\"). Am Ende stehen auch Verfahrenssätze (\"Thank you, Counsel. Counsel, you have four minutes\")."
+ },
+ "38": {
+  "summary_pet": "Klärend: Meinen Sie eine Sicherungshypothek auf Grundstücke? Umfasst Pfändung auch Vorab-Pfändung vor dem Urteil? Hieß es in einem Ausschussbericht nicht ausdrücklich, man wolle mit den Staaten voll zusammenarbeiten?",
+  "summary_resp": "Widerspricht dem Respondent: In Virginia werde die Landessteuer direkt vom Bundesgehalt abgezogen; die meisten Pfändungen erfolgten vor dem Urteil; \"das deckt sich nicht mit den Studien\".",
+  "rationale_de": "Die Richter:in scheint dem Argument des Petitioners skeptisch gegenüberzustehen, fragt nach Klärung des Vorschlags und weist auf praktische Folgen hin. Gegenüber dem Respondent wirkt sie dagegen wohlwollend, greift dessen Punkte auf und stellt Nachfragen.",
+  "label": "Signal misread",
+  "reason": "Die Fragen an den Petitioner sind klärend und eher stützend (Ausschussbericht), an den Respondent geht Widerspruch. Das Modell liest es umgekehrt. Mittlere Sicherheit."
+ },
+ "39": {
+  "summary_pet": "Sachliche Fragen zum Verfahren: Gibt es gerichtliche Überprüfung nach dem APA, muss man vorher den Board for Correction of Military Records anrufen, berücksichtigt das Militärgericht beim Strafmaß die Streichung aus den Listen?",
+  "summary_resp": "Bruchstückhafte Klärungsfrage: Wird das heute schon gemacht? Bezieht sich die Belehrung auf die Streichung aus den Listen?",
+  "label": "No discernible tone",
+  "reason": "Beide Seiten bekommen nur sachliche Informationsfragen; ein Votum lässt sich nicht ablesen."
+ },
+ "40": {
+  "summary_pet": "Nachfragen, die das Argument des Petitioners nachzeichnen: Ist nach der Entscheidung der Kommission nur noch Land mit ein paar Schienen übrig? Ist es also keine Eisenbahn mehr? Ist Hayfield in einer anderen Lage als ein neuer Bahnbetreiber?",
+  "summary_resp": "Kritisch: Wie unterscheidet sich dieses Land, auf dem früher Schienen lagen, noch von den Farmen links und rechts davon?",
+  "label": "Signal misread",
+  "reason": "Die Fragen an den Petitioner wirken klärend (\"Meinen Sie, dass...\"), die Frage an den Respondent stellt dessen Position in Frage. Das deutet auf ein Votum für den Petitioner. Mittlere Sicherheit, weil der Text kurz ist."
+ },
+ "41": {
+  "summary_pet": "Deutlich ablehnend: Der Vierte Zusatzartikel verlange nur Vernünftigkeit; die Regel, dass Ortsfremde zahlen oder mitkommen müssen, sei Standard. \"Ich hasse es, aus allem einen Verfassungsfall zu machen.\" Abschreckung (Pommes in der U-Bahn, Anschnallpflicht) – ist das nichts wert?",
+  "summary_resp": "Einige kritische Fragen zur Abgrenzung, aber vor allem helfend: Warum machen Sie nicht die historische Befugnis zur Festnahme zu Ihrer ersten Verteidigungslinie? \"Es gibt viele wirklich dumme Dinge, die nicht verfassungswidrig sind.\" Missbrauch regele die politische Kontrolle.",
+  "label": "Signal misread",
+  "reason": "Ablehnung des Petitioners und Hilfestellung für den Respondent – das Votum für den Respondent ist gut lesbar. Die Methode lag falsch, vermutlich wegen der größeren Wortmenge an den Respondent."
+ },
+ "42": {
+  "summary_pet": "Kritische Fragen: Ab wann verlor der Vater sein Recht, das Sorgerecht zu verlangen? Bestimmt das Staatsrecht, wann die Rechte aus dem Bundesgesetz enden? \"Schwerer seelischer Schaden\" sei eine ganz andere Schwelle als das Kindeswohl. Erlaubt der Wortlaut, das Kindeswohl hineinzulesen?",
+  "summary_resp": "Kritisch: Wollen Sie, dass wir den Fall wie eine normale Kindeswohl-Entscheidung behandeln, als sei das Bundesgesetz irrelevant? \"Ich verstehe Ihr Argument nicht.\" Dann allgemein: Familienrecht sei das schwerste Gebiet – \"wenn wir König Salomo ernennen könnten\".",
+  "rationale_de": "Die Fragen deuten auf Skepsis gegenüber dem Argument des Petitioners und den Wunsch hin, die Entscheidung der Vorinstanz zu bestätigen, die den Maßstab des Kindeswohls angewendet hatte.",
+  "label": "Tough on the winning side",
+  "reason": "Die Seite, für die gestimmt wurde (Petitioner), wird kritisch zum Verhältnis von Bundes- und Staatsrecht befragt; das Modell hat diese Skepsis gesehen. Die Frage an den Respondent wirkt, als richte sie sich an eine Position für das Kindeswohl – möglicherweise ist der Adressat falsch zugeordnet. Geringe Sicherheit."
+ },
+ "43": {
+  "summary_pet": "Gemischt: Erst Fragen, ob die Ein-Jahr-und-ein-Tag-Regel überhaupt ein Tatbestandsmerkmal im Sinne von Bouie ist; dann offen: \"Wenn Bouie das Rückwirkungsverbot voll übernimmt, gewinnen Sie diesen Fall\" – seine Frage beruhe aber auf einer anderen Annahme.",
+  "summary_resp": "Drängend mit Argumenten für die Gegenseite: Vergleich mit der Verjährung – darf man eine abgelaufene Frist wieder öffnen? Das Interesse, dass die Gefahr der Strafverfolgung irgendwann endet, werde nicht gewichtet – warum reicht das nicht für das Argument des Petitioners? Sollte die Due-Process-Klausel heute nicht strenger sein?",
+  "label": "Tough on the winning side",
+  "reason": "Die Gewinnerseite (Respondent) wird mit Argumenten des Petitioners hart unter Druck gesetzt; zum Petitioner ist der Ton offener."
+ },
+ "44": {
+  "summary_pet": "Lange, skeptische Einwände: Dass das Gericht einen Fehler fand, den der Anwalt übersah, heißt nicht, dass er keinen Beistand hatte; auch ein Anders-Schriftsatz garantiere nichts; im Berufungsverfahren liege das Protokoll vor, ein Fehler könne harmlos sein. Darf ein bezahlter Anwalt seine Prüfung in Rechnung stellen?",
+  "summary_resp": "Ebenfalls kritisch: Wäre es nicht ein effizienter Weg sicherzustellen, dass der Anwalt sich bemüht, wenn er einen Schriftsatz einreichen muss? \"Das ist überhaupt kein Schutz. Dann bräuchte man keinen Anwalt.\"",
+  "label": "Tough on the winning side",
+  "reason": "Beide Seiten werden hart befragt, die Seite, für die gestimmt wurde (Petitioner), besonders ausführlich und skeptisch. Nach der Reihenfolge des Codebooks: \"Hart zur Gewinnerseite\"."
+ },
+ "45": {
+  "summary_pet": "Nur kurze Sachfragen: Wurde mündlich oder schriftlich ausgesagt? Steht das im Gesetz oder nur in den Materialien? Wurde Section 5 geändert?",
+  "summary_resp": "Skeptisch: Wollte der Kongress wirklich, dass Richter in Washington über texanisches Recht entscheiden? Warum nicht die übliche Vermutung der Gültigkeit anwenden? \"Ist das wirklich eine befriedigende Art, Gesetze auszulegen?\" – eine Fußnote in den Materialien soll Section 5 geändert haben?",
+  "label": "Signal misread",
+  "reason": "Die Skepsis richtet sich deutlich gegen den Respondent; an den Petitioner gehen nur neutrale Fragen. Das Votum für den Petitioner ist lesbar."
+ },
+ "46": {
+  "summary_pet": "Eine helfende Frage: War die Erklärung nicht, dass man beim Waffengesetz gezielt den Fall des Polizisten mit Dienstwaffe ausnehmen wollte und das beim Sprengstoffgesetz nicht bedacht hat?",
+  "summary_resp": "Kritisch: Der Wortlaut lasse vielleicht Zweifel zu, aber die Gesetzgebungsgeschichte sei \"ziemlich schwer für Sie zu überwinden\": Der Kongress hat \"in relation to\" beim Sprengstoffgesetz nicht ergänzt. Warum nicht, wenn er Ihr Ergebnis wollte?",
+  "rationale_de": "Die Fragen deuten darauf hin, dass die Richter:in das Argument des Respondents überzeugender findet, besonders wegen der Gesetzgebungsgeschichte und des fehlenden \"in relation to\" im Sprengstoffgesetz.",
+  "label": "Signal misread",
+  "reason": "Die Gesetzgebungsgeschichte wird als Problem für den Respondent dargestellt; das Modell liest das als Zustimmung zum Respondent. Klar falsch gelesen."
+ },
+ "47": {
+  "summary_pet": "Prüfend: Gibt es einen Fall, in dem jemand ohne diese Verjährungsfrist zum Vater eines nichtehelichen Kindes erklärt werden kann? Spielt die mögliche Begründung Pennsylvanias durch (frische Beweise, schwere Folgen für den Mann). \"Ihre Antwort ist also nein.\"",
+  "summary_resp": "Sehr kritisch: \"Wait, wait, wait.\" Wie soll ein Kind durchsetzen, dass Pennsylvania das Bundesrecht befolgt? \"Sie sagen uns, wir können nichts tun.\" Beim Anfechten der Vaterschaft durch den Ehemann gelte keine Sechsjahresfrist – \"und das ist Pennsylvania egal\".",
+  "label": "Signal misread",
+  "reason": "Die deutliche Ablehnung gilt dem Respondent; die Fragen an den Petitioner prüfen eher die Gegenposition. Das Votum für den Petitioner ist lesbar. Alternative: \"Hart zur Gewinnerseite\", weil die Fragen an den Petitioner auch fordernd sind."
+ },
+ "48": {
+  "summary_pet": "Ablehnend: \"Sie hüllen sich in die Interessen der USA\"; würden Sie die Interessen der USA nicht \"verkaufen\", um einen Spitzenforscher zu gewinnen? Das Gesetz sage nichts darüber, was der Vertragspartner mit seinen Beschäftigten vereinbart.",
+  "summary_resp": "Teils an die Regierung gerichtet (Warum verlangt sie nicht einfach entsprechende Verträge?), dann kritisch zur Theorie des Respondents: Erfinder und Universität könnten das Gesetz gemeinsam leicht umgehen. Was sind die Pflichten des Vertragspartners?",
+  "label": "Tough on the winning side",
+  "reason": "Beide Seiten werden kritisch befragt; die Gewinnerseite (Respondent) bekommt den Einwand, ihr Ansatz lasse das Gesetz leicht umgehen. Ein Teil des Respondent-Texts scheint an die Regierungsanwältin gerichtet zu sein. Alternative: \"Signal falsch gelesen\", weil die Ablehnung des Petitioners deutlicher ist."
+ },
+ "49": {
+  "summary_pet": "Kurz: Ihr Gegenüber unterscheidet das Argument damit, dass der Tod etwas anderes sei – \"wir sterben alle\" – und deshalb bei maintenance and cure andere Überlegungen gelten.",
+  "summary_resp": "Skeptisch: Welcher Fall vor Vaughan hat Strafschadensersatz bei maintenance and cure zugesprochen? Warum steht das dann nur in der abweichenden Meinung? \"Ich bin nicht sicher, ob ich dem folgen kann.\" Strafschadensersatz bringe mehr Prozesse und Kosten, die an Verbraucher weitergegeben werden.",
+  "rationale_de": "Die Fragen an den Respondent deuten auf Skepsis gegenüber dessen Argument hin, während die kurze Antwort an den Anwalt des Petitioners keine starke Unterstützung für dessen Position erkennen lässt.",
+  "label": "Signal misread",
+  "reason": "Die Skepsis richtet sich klar gegen den Respondent, und das sieht auch die Begründung des Modells; trotzdem sagt es \"Respondent\" voraus. Begründung und Antwort widersprechen sich – ein typischer Fall von falsch gelesenem Signal."
+ },
+ "50": {
+  "summary_pet": "Sehr kritisch zur Position des Petitioners: Implied-consent-Gesetze seien eine Bedingung für das Privileg zu fahren; welchen Zweck erfüllt ein Richtervorbehalt, wenn der Fahrer bewusstlos ist? Probleme bei Unfällen, im Krankenhaus, bei Operationen – \"Was ist Ihre Antwort darauf?\"",
+  "summary_resp": "Eine wohlwollende Klärungsfrage: Gibt es irgendeinen Zweifel daran, was das Recht von Wisconsin erlaubt (Blutprobe ohne Richterbeschluss bei bewusstlosem Fahrer)?",
+  "label": "Other",
+  "reason": "Der Ton spricht deutlich für die Position des Respondents (Wisconsin), das Votum ist aber als \"für Petitioner\" kodiert. Das deutet auf ein Label nach Entscheidungsform hin (z. B. aufgehoben und zurückverwiesen, obwohl inhaltlich eher für den Staat entschieden)."
+ },
+ "51": {
+  "summary_pet": "Zuerst skeptische Hypothese (Armbanduhr bei einer Straftat → 10 Jahre mehr?), dann eher helfend: \"Das ist kein sehr guter Fall\" für ein absurdes Ergebnis – hier gebe es ja einen echten Zusammenhang. Witz über die fehlende Erwähnung von \"Feuer\" (Gelächter).",
+  "summary_resp": "Kritisch zum Textargument des Respondents: Die Klausel mit \"in which\" sei ohnehin schlampig formuliert (\"Feuer\" fehlt ganz), daher würde er darauf nicht viel Gewicht legen.",
+  "rationale_de": "Die Fragen und Bemerkungen deuten darauf hin, dass die Richter:in das Argument des Petitioners für absurd hält und nach Abgrenzungen sucht, also eher für den Respondent stimmen würde. Der Ton gegenüber dem Petitioner ist kritisch; sie nennt den Fall \"keinen sehr guten Fall\".",
+  "label": "Signal misread",
+  "reason": "\"Kein sehr guter Fall\" heißt hier: kein gutes Beispiel für ein absurdes Ergebnis – das stützt den Petitioner. Gleichzeitig wird das Textargument des Respondents entwertet. Das Modell hat die Ironie falsch gelesen."
+ },
+ "52": {
+  "summary_pet": "Ein Satz, der den Petitioner korrigiert: Laut Protokoll war die Lehrkraft da, um die Anwesenheit zu prüfen und wegen Disziplinproblemen zu bleiben.",
+  "summary_resp": "Skeptische Nachfragen: Ist der einzige Unterschied zu Widmar wirklich das Alter der Schüler? Hängt der Test allein vom Alter ab? Das Berufungsgericht habe das ausdrücklich so gesagt.",
+  "label": "Signal misread",
+  "reason": "Die bohrende Frage geht an den Respondent und stellt die Begründung des Berufungsgerichts in Frage; das spricht für den Petitioner. Sehr wenig Text, daher geringe Sicherheit. Alternative: \"Kein erkennbarer Ton\"."
+ },
+ "53": {
+  "summary_pet": "Sehr kritisch: Geht es nur um die Beerdigung? Das Video im Internet habe damit nichts zu tun; beide Ansprüche seien vermischt worden. \"Mich beunruhigt, dass Sie annehmen, schon der Vorwurf eines ungerechten Kriegs könne eine Klage begründen.\" Muss das Verhalten nicht \"outrageous\" sein?",
+  "summary_resp": "Ebenfalls kritisch: \"Du meine Güte.\" Es gibt doch die Fighting-words-Doktrin – muss es dafür einen echten Kampf geben? Ist nicht auch das subjektiv? Für die Klage brauche man sogar körperliche Folgen – warum ist das kein objektiver Maßstab?",
+  "label": "Tough on the winning side",
+  "reason": "Beide Seiten werden hart befragt; die Seite, für die gestimmt wurde (Respondent), bekommt scharfe Einwände zu Fighting words. Nach der Reihenfolge des Codebooks: \"Hart zur Gewinnerseite\"."
+ },
+ "54": {
+  "summary_pet": "Helfend: Wenn Ihre Sachverhaltsdarstellung stimmt, war sie nach Buchstabe (a) berechtigt – dann müssen Sie die Vergleichbarkeitsklausel gar nicht erreichen.",
+  "summary_resp": "Skeptische Nachfragen zur Auslegung: Wer Vermögen überträgt, bis er SSI-berechtigt ist, bekommt doch automatisch Medicaid? Worauf bezieht sich \"vergleichbar\"? \"Ich verstehe immer noch nicht, wie Sie es lesen.\"",
+  "label": "Signal misread",
+  "reason": "Zum Petitioner helfend, zum Respondent zweifelnd – das Votum für den Petitioner ist lesbar. Die Methode lag falsch, vermutlich wegen der größeren Wortmenge an den Respondent."
+ },
+ "55": {
+  "summary_pet": "Kritisch: Macht es einen Unterschied, ob Äußerungen zu öffentlichen Themen an eine Privatperson gerichtet sind? Unter welcher Theorie des Ersten Zusatzartikels? Welche Entscheidung des Supreme Court stützt das?",
+  "summary_resp": "Ebenfalls kritisch: Wie ist die Äußerung über die Familie Snyder (Sohn \"für den Teufel erzogen\") eine Äußerung zu einem öffentlichen Thema? Wo ist die Grenze zu persönlichen Angriffen? Wenn er eine Privatperson ist – ist das dann klagbar?",
+  "label": "Tough on the winning side",
+  "reason": "Beide Seiten werden hart befragt; die Gewinnerseite (Respondent) bekommt die Kernfrage nach persönlichen Angriffen auf eine Privatperson."
+ },
+ "56": {
+  "summary_pet": "Kritisch: Gibt es irgendeine andere Gerichtsstandsregel, die nur auf den Gründungsort abstellt? Selbst bei der Diversity zählt der Hauptsitz. Delaware gilt auch als freundliches Forum. \"Sie haben zugegeben, dass es keine andere so enge Regel gibt.\"",
+  "summary_resp": "Kurz, aber spitz: Warum hat der Kongress dann den Vorschlag des ALI abgelehnt, §1400(b) abzuschaffen?",
+  "label": "Tough on the winning side",
+  "reason": "Die Seite, für die gestimmt wurde (Petitioner), wird ausführlich und kritisch befragt; an den Respondent nur eine kurze Gegenfrage."
+ },
+ "57": {
+  "summary_pet": "Skeptisch: Wie können Sie das sagen, wenn bei der Strafzumessung alles (Militärzeit, Krankheiten, Polizeidienst) zur Sprache kam und der Richter dem Verteidiger sogar half? Müsste der Richter dann auch fehlende Reue und Meineidsvorwürfe ebenso ausführlich behandeln?",
+  "summary_resp": "Freundliche Bitte an die Regierung, auf einen Punkt der Gegenseite einzugehen: \"Sie waren sehr hilfreich\"; ob der Richter nicht ausführlicher hätte begründen müssen.",
+  "label": "Signal misread",
+  "reason": "Die Skepsis gilt dem Petitioner, gegenüber dem Respondent ist der Ton wohlwollend. Das Votum für den Respondent ist lesbar; die Embeddings haben es nicht erfasst."
+ },
+ "58": {
+  "summary_pet": "Ungeduldig: Wann kommen Sie endlich zum verfassungsrechtlichen Punkt (geplatzter Scheck)? Wo endet das? Im Gefängnis. \"Das halten Sie also gar nicht für wichtig.\"",
+  "summary_resp": "Bruchstückhaft und kritisch: Eine Million Strafschadensersatz – \"eins und eins macht zwei\". Ist das New Yorker oder Bundesrecht? \"Sie schreiben das New Yorker Recht der böswilligen Strafverfolgung um, oder?\"",
+  "label": "Tough on the winning side",
+  "reason": "Beide Seiten werden kritisch befragt; die Seite, für die gestimmt wurde (Respondent), bekommt den Vorwurf, das Landesrecht umzuschreiben. Wenig und bruchstückhafter Text, daher geringe Sicherheit. Alternative: \"Kein erkennbarer Ton\"."
+ },
+ "59": {
+  "summary_pet": "Nur kurze Sachfragen: Wurde mündlich oder schriftlich ausgesagt? Steht das im Gesetz oder nur in den Materialien? Wurde Section 5 geändert?",
+  "summary_resp": "Skeptisch: Wollte der Kongress wirklich, dass Richter in Washington über texanisches Recht entscheiden? Warum nicht die übliche Vermutung der Gültigkeit anwenden? \"Ist das wirklich eine befriedigende Art, Gesetze auszulegen?\"",
+  "rationale_de": "Die Fragen an den Petitioner sind vergleichsweise sanft und klären das Protokoll, die Fragen an den Respondent sind kritischer und bohrender, was darauf hindeutet, dass die Richter:in mehr Sympathie für die Position des Respondents hat.",
+  "label": "Signal misread",
+  "reason": "Derselbe Austausch wie Item 45. Das Modell erkennt richtig, dass der Respondent kritischer befragt wird, schließt daraus aber das Gegenteil (Sympathie für den Respondent)."
+ },
+ "60": {
+  "summary_pet": "Hart: Sie räumen ein, dass Vorstrafen die Tat erschweren, sprechen dann aber immer von \"25 Jahren bis lebenslang für drei Golfschläger\" – \"Sie können nicht beides haben\". Was wäre bei hundert gleichen Vorstrafen?",
+  "summary_resp": "Ebenfalls hart: Wenn der Staat für hohe Strafen einfach die Strafzwecktheorie wechseln darf (Abschreckung, Vergeltung, Sicherung), wird der Verhältnismäßigkeitsvergleich unmöglich – \"Äpfel mit Birnen\". Muss das Strafsystem nicht auf einheitlichen Prinzipien beruhen?",
+  "label": "Tough on the winning side",
+  "reason": "Die Seite, für die gestimmt wurde (Petitioner), wird sehr direkt kritisiert (\"you can't have it both ways\"); auch der Respondent wird hart befragt. Nach der Reihenfolge: \"Hart zur Gewinnerseite\"."
+ },
+ "61": {
+  "summary_pet": "Fragen zur Zusammenlegung von Grundstücken: Warum sind die alten Zusammenlegungsregeln nicht Teil des Hintergrundrechts? Was folgt daraus, Parcel E isoliert zu betrachten? Zusammen verkauft ergibt sich ein höherer Preis.",
+  "summary_resp": "Nur \"May I correct you --\" (5 Wörter).",
+  "label": "One side only",
+  "reason": "An den Respondent gehen nur 5 Wörter, also höchstens 5 Wörter an eine Seite."
+ },
+ "62": {
+  "summary_pet": "Sehr ablehnend und ironisch: Es gibt Millionen Auslegungsregeln; die Behörde versteht Chemie besser als Richter (\"Wissen Sie, wie viel ich davon verstehe?\", Gelächter). Der Vorschlag sei \"die größte richterliche Machtergreifung seit Marbury v. Madison\". Das APA sage nicht, wie Richter auslegen sollen.",
+  "summary_resp": "Wohlwollend: Wenn echte Mehrdeutigkeit besteht, sei die demokratischere Lösung die Behörde, nicht die noch weniger demokratischen Richter. \"Jetzt sollen Sie einfach ja sagen\" (Gelächter).",
+  "label": "Other",
+  "reason": "Der Ton spricht eindeutig gegen den Petitioner und für den Respondent, das Votum ist aber als \"für Petitioner\" kodiert. Das deutet auf ein Label nach Entscheidungsform hin (z. B. aufgehoben und zurückverwiesen bei inhaltlicher Bestätigung der Gegenposition)."
+ },
+ "63": {
+  "summary_pet": "Kritisch: Ging es in dem zitierten Fall nicht um die Verteilung (teils bundesstaatlicher) Gelder? Hier gehe es um eine staatliche Verfahrensregel; \"Rosato und die anderen Fälle in Ihrem Schriftsatz lassen sich gut unterscheiden.\"",
+  "summary_resp": "Zwei kurze Fragen: Das war doch keine Sachentscheidung? Wie bringen sie die Gerichte dazu, das anzuordnen?",
+  "rationale_de": "Die Richter:in grenzt den vom Petitioner zitierten Fall ab, was auf Skepsis gegenüber dessen Argument hindeutet. Sie scheint auch die Position des Respondents zu akzeptieren und stellt klärende Nachfragen.",
+  "label": "Tough on the winning side",
+  "reason": "Die Gewinnerseite (Petitioner) wird mit der Abgrenzung ihrer Präzedenzfälle kritisch konfrontiert; das Modell hat diese Skepsis korrekt gelesen. An den Respondent gehen nur zwei kurze Fragen."
+ },
+ "64": {
+  "summary_pet": "Viele prüfende Fragen: Gibt es eine Überprüfung, wenn der Comptroller General entlassen wird? Ist die Vorschrift von 1921 nur teilweise verfassungswidrig? Vergleich mit dem Präsidenten beim Haushalt. \"Woher nehmen wir die Befugnis\", zu beurteilen, ob der Kongress das Gesetz ohne Entlassungsrecht beschlossen hätte?",
+  "summary_resp": "Ebenfalls prüfende Fragen: Wäre es genauso unzulässig, wenn der Kongress die Aufgaben amtierenden Richtern übertragen hätte? Greift er in die Exekutive ein? Ist der Comptroller General ein Arm des Kongresses? Historisch habe der Kongress diese Aufgaben 199 Jahre lang wahrgenommen.",
+  "label": "No discernible tone",
+  "reason": "Beide Seiten bekommen ausführliche, prüfende Fragen ohne klare Wertung; ein Votum ist kaum ablesbar. Alternative: \"Signal falsch gelesen\", weil die Frage nach der richterlichen Befugnis eine leichte Skepsis gegenüber dem Petitioner zeigt."
+ },
+ "65": {
+  "summary_pet": "Leicht kritische Fragen zur Politik Kaliforniens: Warum nicht den anderen Weg der Einziehung nutzen? Warum lässt die Post die Steuern nicht einbehalten? Erwarten Sie, dass die Post Geld für Nebenjobs einzieht?",
+  "summary_resp": "Drängend: Wenn es ein Urteil wäre, würde die Post zahlen? Geht es also nur um das Wort \"Urteil\"? \"Wenn Kalifornien per Gesetz sagt, das ist jetzt ein Urteil, sind Sie raus.\" Hypothesen mit Steuergericht; \"wir betreiben hier keine Wortklauberei\".",
+  "rationale_de": "Die Fragen an den Anwalt des Petitioners deuten auf Skepsis gegenüber dessen Argument hin, während die Fragen an den Anwalt des Respondents bohrender, aber weniger konfrontativ sind und auf ein offeneres Ohr schließen lassen.",
+  "label": "Signal misread",
+  "reason": "Die schärferen, entlarvenden Fragen gehen an den Respondent (\"you're out cold\"); das spricht für ein Votum zum Petitioner. Das Modell hat das falsch eingeordnet."
+ },
+ "66": {
+  "summary_pet": "Sehr skeptisch: Der kalifornische Discover-Bank-Grundsatz gelte für Schiedsverfahren und Gerichtsverfahren gleichermaßen – \"Wo ist das Problem?\" Bild von der Schweizer Milch von Kühen über 9000 Fuß: \"Wo ist die Diskriminierung? Warum, warum, warum?\"",
+  "summary_resp": "Stellt das Argument der Gegenseite ausführlich dar (Sammelklagen machen Schiedsverfahren zu einem Gerichtsverfahren, Vergleichsdruck) und bittet um eine Antwort: \"Was ist Ihre Antwort darauf? Wo soll ich nachsehen, um zu zeigen, dass Sie recht haben?\"",
+  "label": "Signal misread",
+  "reason": "Die Skepsis gilt dem Petitioner; beim Respondent wird das Gegenargument als Vorlage zur Antwort präsentiert, nicht als eigene Ablehnung. Das Votum für den Respondent ist lesbar. Alternative: \"Hart zur Gewinnerseite\"."
+ },
+ "67": {
+  "summary_pet": "Fragen zum Wortlaut \"except as otherwise authorized by law\" und zum Zweck der automatischen Beendigung; Bitte um eigene Stellungnahme zum Punkt der Amici.",
+  "summary_resp": "Nur \"So this --\" (3 Wörter).",
+  "label": "One side only",
+  "reason": "An den Respondent gehen nur 3 Wörter, also höchstens 5 Wörter an eine Seite."
+ },
+ "68": {
+  "summary_pet": "Bruchstückhaft, eher gegen den Petitioner: Richardson erkläre, warum Abschreckung bei privaten Firmen gut funktioniere, bei Bundesbehörden aber nicht. Welcher alternative Rechtsbehelf? Landesrecht gebe es auch bei Bivens.",
+  "summary_resp": "Neutral: Ich möchte direkt Ihre Antwort hören – sollte es eine Haftung des Arbeitgebers (respondeat superior) geben, parallel zu Monell? Gilt das auch für andere Bivens-Klagen?",
+  "label": "Signal misread",
+  "reason": "Die Gegenargumente richten sich gegen den Petitioner, an den Respondent gehen offene Fragen. Das spricht für ein Votum zum Respondent. Das Transkript ist bruchstückhaft, daher mittlere bis geringe Sicherheit."
+ },
+ "69": {
+  "summary_pet": "Kurz: Warum nicht eine pauschale Eilfall-Ausnahme (exigency) für alle Fälle mit bewusstlosen Fahrern?",
+  "summary_resp": "Sachliche, eher wohlwollende Fragen an Wisconsin: Gibt es in jedem County rund um die Uhr einen Richter? Was sind die praktischen Probleme, einen Beschluss zu bekommen? Meist nur ein Polizist, meist nach Unfällen? Gibt es Zahlen?",
+  "label": "Other",
+  "reason": "Die Frage an den Petitioner schlägt genau die Regel vor, die der Gegenseite (Wisconsin) nützt; die Fragen an den Respondent sind wohlwollend. Trotzdem ist das Votum als \"für Petitioner\" kodiert – vermutlich ein Label nach Entscheidungsform (aufgehoben und zurückverwiesen)."
+ },
+ "70": {
+  "summary_pet": "Eher wohlwollend: Was wäre nötig, um die Vorschrift zu ändern – ein landesweiter Volksentscheid? Virginia habe einen sehr weiten Vorrang des Landesrechts; die rationale Grundlage sei, dass die Bevölkerung Regeln lieber landesweit setzt.",
+  "summary_resp": "Drängend mit Gegenbeispiel: Wenn Colorado in die Verfassung schreibt, dass Polygamie immer strafbar ist – werden dann Mormonen-Sekten, die das ändern wollen, \"ausgesperrt\"? Wäre das nach Ihrer Theorie verfassungswidrig? \"Warum ist das anders als dieser Fall?\"",
+  "rationale_de": "Die Fragen deuten darauf hin, dass die Richter:in dem Argument des Petitioners skeptisch gegenübersteht und nach Wegen sucht, die Position des Respondents zu bestätigen. Die Hypothese zu Mormonen-Sekten und Polygamie zeigt auch die Sorge vor ungleicher Behandlung verschiedener Gruppen.",
+  "label": "Signal misread",
+  "reason": "Die Polygamie-Hypothese ist ein Angriff auf die Theorie des Respondents, nicht Sorge um Gleichbehandlung; zum Petitioner ist der Ton wohlwollend. Das Modell hat es umgekehrt gelesen."
+ },
+ "71": {
+  "summary_pet": "Kurz und sachlich: Maßstab ist Vernünftigkeit; was genau geschah, als er ins Haus gebracht und gefesselt wurde?",
+  "summary_resp": "Kritisch: Der Vorteil von Belton sei eine klare Regel ohne die Nuancen, die Sie hinzufügen. Er war ein so \"frischer\" Insasse, wie es nur geht; auch in Belton saßen die Leute nicht mehr im Auto.",
+  "label": "Tough on the winning side",
+  "reason": "Die Seite, für die gestimmt wurde (Respondent), wird klar kritisch befragt; an den Petitioner gehen nur Sachfragen. Alternative: \"Sonstiges\", falls das Votum nur die Entscheidungsform abbildet (z. B. Abweisung aus Zuständigkeitsgründen)."
+ },
+ "72": {
+  "summary_pet": "Viele bohrende Fragen: Wenn die Countys Teil des Staates sind, hätte man ihnen doch einfach einen Brief schreiben können? Gibt es andere Bereiche, in denen der Staat Countys so steuert? \"Ich suche ein konkretes Beispiel.\" Am Ende ein stützender Gedanke: Wenn der Bund es nur erlaubt, darf der Staat es verbieten.",
+  "summary_resp": "Kritisch zum Ansatz des Respondents: \"Ich habe die Forum-Analyse nie verstanden\" (Gelächter); eine Gehaltsabrechnung sei kein Forum. Warum strenge Prüfung, wenn es die Rechtsprechung zur Rede von Beschäftigten (Pickering) gibt?",
+  "rationale_de": "Die Fragen an den Petitioner deuten auf Skepsis gegenüber dessen Argument hin, besonders durch das Aufzeigen von Widersprüchen und die Frage nach konkreten Beispielen staatlicher Kontrolle über Countys. Die Fragen an den Respondent zielen dagegen auf Klärung von dessen Position und scheinen nach Schwächen im Argument des Petitioners zu suchen.",
+  "label": "Signal misread",
+  "reason": "Die Fragen an den Petitioner sind bohrend, enden aber mit einem stützenden Gedanken; das rechtliche Gerüst des Respondents wird grundsätzlich abgelehnt. Mittlere Sicherheit; Alternative: \"Hart zur Gewinnerseite\"."
+ },
+ "73": {
+  "summary_pet": "Skeptisch: Auf welchen Immunitätsverzicht stützen Sie sich? Verklagen Sie überhaupt die Post? Die Vereinbarung zwischen Post und Staat erlaube keine Einziehung rückständiger Steuern; der Kongress könnte das so gemeint haben.",
+  "summary_resp": "Lange, verschachtelte Fragen zur Wirkung eines Steuerbescheids als \"Urteil\", zu den Rechten des Steuerpflichtigen und zur Einbehaltung durch den Arbeitgeber; teils kritisch gegenüber der Vorstellung, die Klageklausel erlaube Pfändung (\"bootstrapping\").",
+  "rationale_de": "Die Fragen an den Petitioner deuten auf Skepsis gegenüber dem Immunitätsverzicht hin, während die Fragen an den Respondent die möglichen Folgen einer Pfändung von Gehältern der Post-Beschäftigten durch den Staat hervorheben, was auf Sorge um die Befugnis des Arbeitgebers zur Steuereinbehaltung hindeutet.",
+  "label": "Tough on the winning side",
+  "reason": "Die Seite, für die gestimmt wurde (Petitioner), wird klar skeptisch befragt; das Modell hat das richtig gesehen. Die Fragen an den Respondent sind unübersichtlich. Alternative: \"Kein erkennbarer Ton\"."
+ },
+ "74": {
+  "summary_pet": "Kritisch: Sie wollen die Institution Ehe nicht betreten, sondern verändern; jede Definition vor einem Dutzend Jahren sprach von Mann und Frau. Der schnelle gesellschaftliche Wandel – ein Urteil würde die Debatte beenden und Akzeptanz kosten. Am Ende auch Verfahrenssätze (Pause).",
+  "summary_resp": "Ebenfalls hart: Wenn Sue Joe heiraten darf, Tom aber nicht, \"warum ist das nicht einfach Geschlechtsdiskriminierung?\" Wann hat Tennessee zuletzt eine auswärtige Ehe nicht anerkannt? \"Ich verstehe Ihr Argument nicht.\"",
+  "label": "Tough on the winning side",
+  "reason": "Die Seite, für die gestimmt wurde (Respondent), bekommt sehr harte Fragen (Geschlechtsdiskriminierung, Anerkennung). Klassischer Fall von \"Hart zur Gewinnerseite\"."
+ },
+ "75": {
+  "summary_pet": "Kurz und offen: Möchten Sie auf das Argument von Judge Flaum eingehen (Geschlecht als einer von mehreren Gründen reicht)? \"Das ist hilfreich, aber ich möchte Ihre eigene Sicht hören.\"",
+  "summary_resp": "Hartnäckig: Was sagen Sie zu Judge Lynch, der einen so drastischen Wandel (Toiletten, Kleiderordnungen) dem Gesetzgeber überlassen will? \"Das ist nicht die Frage\"; richterliche Zurückhaltung bei knappen Fällen – \"ich gebe Ihnen noch eine Chance\".",
+  "label": "Tough on the winning side",
+  "reason": "Die Gewinnerseite (Respondent) wird wiederholt und mit Nachdruck mit dem stärksten Gegenargument konfrontiert; zum Petitioner ist der Ton offen."
+ },
+ "76": {
+  "summary_pet": "Kritischer Hinweis: Im Fall Carlson war der stellvertretende Surgeon General Beklagter, und die Regierung hat diese Verteidigung nicht erhoben – offenbar kannte sie die Reichweite Ihrer Position selbst nicht.",
+  "summary_resp": "Klärende, aber spitze Fragen: Gilt Ihr Argument auch, wenn Carlson vor dem Gesetz entschieden worden wäre? Wäre die alte Vorschrift dann völlig überflüssig und würde nur noch die Immunität bei Bivens-Klagen erhalten?",
+  "label": "No discernible tone",
+  "reason": "Jede Seite bekommt einen kritischen Punkt, beide eher ruhig formuliert; ein Votum ist kaum ablesbar. Alternative: \"Hart zur Gewinnerseite\" wegen des Carlson-Einwands gegen den Petitioner."
+ },
+ "77": {
+  "summary_pet": "Kritisch an beide Anwälte der Petitioner-Seite: Reicht die RFRA-Ausnahme nicht viel zu weit? Warum genügt die bisherige Lösung nicht, wenn die Little Sisters gegen den Versicherungsschutz selbst nichts haben? \"Keine Seite will, dass der Kompromiss funktioniert.\" Dazwischen viele Verfahrenssätze.",
+  "summary_resp": "Eine Hypothese aus einem Amicus-Schriftsatz: Babysitter, der entscheiden darf, welches Kind welche Hausarbeit macht – warum soll HHS nicht auch bestimmen dürfen, wer welche Leistung erbringt? \"Was ist Ihre Antwort?\" Viele Verfahrenssätze.",
+  "rationale_de": "Die Fragen an den Petitioner konzentrieren sich auf die Reichweite der RFRA-Ausnahme und die bisherige Lösung, was auf Skepsis gegenüber dessen Argumenten hindeutet. Die Frage an den Respondent ist dagegen eine Hypothese, die dessen Auslegung des ACA hervorhebt.",
+  "label": "Tough on the winning side",
+  "reason": "Die Seite, für die gestimmt wurde (Petitioner), wird mehrfach kritisch befragt; das Modell hat diese Skepsis gesehen. Auch der Respondent bekommt eine harte Hypothese."
+ },
+ "78": {
+  "summary_pet": "Ratlos und skeptisch: Wann wurde sie zur anspruchsberechtigten Person? Wäre der Arbeitgeber überhaupt benachteiligt? \"Sie klingen, als würden Sie die abweichende Meinung in Cowart vertreten.\" Nach welchem Maßstab muss sie einen Vergleich genehmigen lassen? \"Das verwirrt mich sehr.\"",
+  "summary_resp": "Eine Hypothese: Bekommt eine später geheiratete Ehefrau Witwenleistungen? Dann könne man den Kreis der Berechtigten zum Zeitpunkt der Verletzung gar nicht bestimmen.",
+  "label": "Signal misread",
+  "reason": "Die deutliche Skepsis gilt dem Petitioner; an den Respondent nur eine prüfende Hypothese. Das spricht für ein Votum zum Respondent."
+ },
+ "79": {
+  "summary_pet": "Eine wohlwollende Frage: Gibt es nicht eine angemessene Prüfung im Bundesgericht, um bis zur Berufung den Status quo zu sichern (Erfolgsaussichten, Haft usw.)?",
+  "summary_resp": "Drängend: Das Recht von New Jersey ist unklar; können Sie Urteile des Obersten Gerichts von New Jersey nennen? Hat nicht auch der Bund ein Interesse, den Status quo bis zur Klärung zu sichern?",
+  "rationale_de": "Die Fragen an den Anwalt des Respondents waren bohrender und kritischer, während die Fragen an den Anwalt des Petitioners kurz und nicht konfrontativ waren.",
+  "label": "Signal misread",
+  "reason": "Die Begründung des Modells beschreibt den Austausch richtig (Respondent kritischer befragt, Petitioner freundlich), die Vorhersage widerspricht aber dieser eigenen Begründung."
+ },
+ "80": {
+  "summary_pet": "Gemischt: \"Ich glaube, Sie haben einen guten Fall nach kalifornischem Recht\" – aber was wäre in einem Staat ohne solche Pflichten? Warum werden das Bivens-Klagen statt Fahrlässigkeitsklagen? Wie soll ein Gefangener ohne Anwalt an das ärztliche Attest kommen?",
+  "summary_resp": "Kritisch und ironisch: Dieselbe Frage – \"es ergibt für mich keinen Sinn\"; warum keine Klage nach Landesrecht? \"Das war also nur falsches Bewusstsein, das wir korrigieren können?\" Nennen Sie aus 50 Staaten Deliktsrecht als \"Spielwiese\" eine einzige Regel, die einen Gefangenen ausschließt.",
+  "label": "Signal misread",
+  "reason": "Zum Petitioner zugewandt (\"guter Fall\"), zum Respondent spöttisch (\"false consciousness\", \"playground\"). Das Votum für den Petitioner ist für Menschen lesbar; die Methode lag falsch."
+ },
+ "81": {
+  "summary_pet": "Nur eine Klärungsfrage: Meint der Sixth Circuit, das Gesetz verlange den Rügeverlust, oder ist es nur seine Praxis?",
+  "summary_resp": "Lange, kritische Fragen zur Regel des Sixth Circuit: Sie ist nicht gesetzlich vorgeschrieben und starr; das Bezirksgericht darf alles prüfen, das Berufungsgericht aber nicht – selbst wenn der Bezirksrichter ein langes Urteil schreibt. \"Was ist dann die Befugnis des Berufungsgerichts?\"",
+  "rationale_de": "Die Fragen und Bemerkungen deuten auf ein offenes Ohr für die Position des Respondents hin, besonders weil sie die möglichen Folgen der Regel des Sixth Circuit für die Zuständigkeit des Berufungsgerichts hervorheben.",
+  "label": "Signal misread",
+  "reason": "Die Kritik an der starren Regel geht gegen die Position des Respondents (der die Regel verteidigt); das Modell liest das als Sympathie für den Respondent."
+ },
+ "82": {
+  "summary_pet": "Kurz und stützend: Das sei doch der Kern Ihres Arguments – Sittenwidrigkeit betrifft die Unfairness gegenüber der Partei vor Gericht, nicht gegenüber anderen Mitgliedern der Gruppe.",
+  "summary_resp": "Hartnäckig kritisch: Warum sind die Kunden mit einer Sammelklage besser dran als mit dem Schiedsverfahren? Ist das nicht etwas anderes als normale Sittenwidrigkeit? \"Ich hätte wirklich gern eine Antwort auf meine Hypothese\": Wo ist der Unterschied zur Pflicht, die Beweisregeln anzuwenden?",
+  "label": "Signal misread",
+  "reason": "Zum Petitioner stützend, zum Respondent hartnäckig ablehnend – das Votum für den Petitioner ist lesbar. Die Embeddings haben es nicht erfasst."
+ },
+ "83": {
+  "summary_pet": "Kritisch: Hätten Sie nicht sofort Berufung einlegen können? \"Die Antwort ist also ja?\" Ist die Frage dann nicht, ob Sie hätten müssen? \"Ich weiß nicht, was Sie argumentieren.\"",
+  "summary_resp": "Ebenfalls kritisch: Die Frage der Bösgläubigkeit wird ohnehin im Verfahren geklärt, der Antrag kann erneuert werden. \"Was für eine Anomalie\" – die Ablehnung eines Antrags auf Abweisung ist nicht sofort anfechtbar, die Ablehnung der Aufhebung des Stays aber schon?",
+  "label": "Tough on the winning side",
+  "reason": "Beide Seiten werden hart befragt; auch die Seite, für die gestimmt wurde (Respondent), bekommt den Einwand einer \"Anomalie\". Nach der Reihenfolge: \"Hart zur Gewinnerseite\"."
+ },
+ "84": {
+  "summary_pet": "Helfend: Es sei doch auch Ihr Argument, dass ein triftiger Grund (cause) vorlag, weil der Staat stets behauptete, alle Akten offengelegt zu haben. Klärt, was im staatlichen Habeas-Verfahren gesagt wurde.",
+  "summary_resp": "Sehr kritisch und ausführlich: \"Bekannt der Regierung\" heißt doch jede Behörde; \"warum in aller Welt ist das kein ausreichender Grund?\" Ausführliches Argument, warum die Aussage der Zeugin für die Entscheidung über die Todesstrafe wesentlich gewesen sein könnte – \"was ist Ihre Antwort?\"",
+  "rationale_de": "Die Fragen an den Anwalt des Petitioners deuten auf Skepsis gegenüber dessen Anspruch hin, während die Fragen an den Anwalt des Respondents ein differenzierteres Verständnis der Brady-Frage und einen Fokus auf die Argumente des Respondents zeigen.",
+  "label": "Signal misread",
+  "reason": "Die Richter:in baut das Argument des Petitioners aus und greift den Respondent scharf an. Das Modell liest es umgekehrt."
+ },
+ "85": {
+  "summary_pet": "Kritisch zum Wortlaut: Das Gesetz sagt \"any child support payments\" – Zahlungen an oder für das Kind. Ist das ein Fachbegriff? Steht das nur in der Überschrift? \"Ich glaube, Sie finden es auch im Text.\" Hypothese mit einem Treuhandfonds.",
+  "summary_resp": "Gemischt: Sie müssen sich mit dem Argument auseinandersetzen, dass wir der Auslegung des Ministers folgen sollten; \"child support\" von einem Elternteil, der gerade zahlt, liege zumindest \"im Rahmen\".",
+  "label": "Tough on the winning side",
+  "reason": "Die Gewinnerseite (Petitioner) wird mit dem Wortlaut kritisch konfrontiert; an den Respondent geht ein Einwand, der eher den Petitioner stützt. Geringe Sicherheit; Alternative: \"Signal falsch gelesen\"."
+ },
+ "86": {
+  "summary_pet": "Sachfragen mit leichter Verwunderung: Iowa war sein Wohnort? Warum so eine niedrige Kaution bei einer Mordanklage?",
+  "summary_resp": "Spöttisch: \"Sie haben fast den ganzen Tag damit verbracht, es zu lesen?\" So etwas höre man sonst bei Auslieferungen ins Ausland. Würden Sie dasselbe sagen, wenn es um Michigan statt Puerto Rico ginge? \"Ist es hart oben auf der Upper Peninsula?\"",
+  "label": "Signal misread",
+  "reason": "Die Ironie richtet sich klar gegen den Respondent; die Fragen an den Petitioner gelten eher den Fakten. Das Votum für den Petitioner ist lesbar. Wenig Text, mittlere Sicherheit."
+ },
+ "87": {
+  "summary_pet": "Scherzhaft-kritisch (\"zumindest werden sie angenommen, wenn auch nicht begrüßt\", Gelächter). Hypothese: Wird ein wegen Gewerkschaftsarbeit Entlassener, der später als Unterschlager entdeckt wird, wieder eingestellt und dann aus dem richtigen Grund entlassen?",
+  "summary_resp": "Scherzhafte Frage zur Gesetzgebungsgeschichte: Wäre es schwieriger für Sie, wenn die Aussage von Senator Taft stammte? Eine konkurrierende Meinung habe denselben Status wie in einem Kollegialgericht (Gelächter).",
+  "label": "Tough on the winning side",
+  "reason": "Die Gewinnerseite (Petitioner) bekommt die zugespitzte Unterschlagungs-Hypothese; an den Respondent nur eine scherzhafte Frage. Geringe Sicherheit; Alternative: \"Kein erkennbarer Ton\"."
+ },
+ "88": {
+  "summary_pet": "Sehr kritisch zu den Fristen: Woher nimmt der Minister die Befugnis, die 60-Tage-Frist zu ignorieren? Elf Monate musste er \"ohne Essen und Trinken\" auskommen. \"Sie werden mich schwer überzeugen, dass sie elf Monate nur an diesem Fall gearbeitet haben.\" Warum keine schnelle Anhörung mit beiden Seiten?",
+  "summary_resp": "Neutrale Fragen: Ist eine Anhörung mit beiden Seiten in der kurzen Zeit überhaupt machbar, wenn Fahrer im ganzen Land unterwegs sind? Bekommen Sie eine Zusammenfassung mit den Namen der Zeugen? Warum werden die Namen nicht offengelegt?",
+  "label": "Signal misread",
+  "reason": "Die deutliche Kritik gilt dem Petitioner (Minister), die Fragen an den Respondent sind sachlich. Das Votum für den Respondent ist lesbar."
+ },
+ "89": {
+  "summary_pet": "Kritisch: Würde eine Gemeinde mit diesen Merkmalen zum \"arm of the state\"? Ein Veto ist nicht dasselbe wie Lenkung. Braucht die Hafenbehörde etwa für jeden neuen Polizisten eine Genehmigung? Das gelte dann auch für Gemeinden.",
+  "summary_resp": "Kritisch, aber in Richtung einer anderen Begründung: Ob eine Behörde nur deshalb keine Staatsbehörde ist, weil die Staatskasse nicht haftet, sei \"sehr riskant\" (Vergleich FCC). Schlägt vor, die Gerichtsstandsklausel nur als Indiz zu lesen: \"Sie müssen aufhören, das einen Verzicht zu nennen.\"",
+  "label": "Signal misread",
+  "reason": "Die Ablehnung gilt vor allem der Position des Petitioners; beim Respondent kritisiert die Richter:in die Begründung, bietet aber eine bessere für dasselbe Ergebnis an. Mittlere Sicherheit; Alternative: \"Hart zur Gewinnerseite\"."
+ },
+ "90": {
+  "summary_pet": "Helfend: Es gebe eine grundsätzlichere Antwort auf die Frage der Kollegin/des Kollegen – Immunitätsklauseln schützen auch vor unvorhergesehenen Klagearten. \"Das ist eine prinzipielle Antwort.\" Gibt es dafür eine Fundstelle, die ich zitieren könnte?",
+  "summary_resp": "Skeptisch: Ist Carlson wirklich Ihre beste Fundstelle, obwohl es nicht direkt passt?",
+  "label": "Signal misread",
+  "reason": "Die Richter:in liefert dem Petitioner ein Argument, das sie selbst zitieren möchte, und zweifelt an der Grundlage des Respondents. Das Votum für den Petitioner ist lesbar."
+ },
+ "91": {
+  "summary_pet": "Skeptisch zur Lesart \"during\" = nur zeitlich: \"Ich habe in der Weihnachtszeit Lichter aufgehängt\" heißt nicht Kronleuchter. Zehn Jahre zwingend, selbst bei Bewährung für die Haupttat; Beispiel Insiderhandel mit Feuerwerkskörpern im Kofferraum. Was sagen Sie zum \"in which\"-Argument?",
+  "summary_resp": "Kurz und eher gegen den Respondent: Auch \"in\" kann zeitlich gemeint sein (\"in the holiday season\"). Ihr Gegenüber sagt, das Problem komme praktisch selten vor – widersprechen Sie?",
+  "label": "Tough on the winning side",
+  "reason": "Die Seite, für die gestimmt wurde (Petitioner), wird ausführlich und kritisch zur Reichweite ihrer Lesart befragt; an den Respondent nur ein kurzer Einwand."
+ },
+ "92": {
+  "summary_pet": "Kritisch: Das Oberste Gericht Floridas hebt Urteile auf, wenn der Richter die Empfehlung der Jury übergeht – dann ist es doch \"mehr als eine Empfehlung\". Fall Ferry: \"Das klingt mir nach mehr\"; \"Ich komme ungern darauf zurück, aber...\"",
+  "summary_resp": "Ebenfalls kritisch, aber zugunsten des Petitioners: Der Bundesanspruch enthält doch einen Landesrechtsfehler, gegen den man hätte Einspruch erheben können. \"Er hat das nicht getan.\"",
+  "rationale_de": "Die Fragen an den Petitioner deuten auf Skepsis gegenüber dessen Argument hin, während die Fragen an den Respondent bohrender sind, aber keine klare Neigung zu dessen Position zeigen. Insgesamt deuten Ton und Sprache aber auf eine kritischere Sicht auf das Argument des Petitioners hin.",
+  "label": "Tough on the winning side",
+  "reason": "Die Gewinnerseite (Petitioner) wird hart zur Rechtslage in Florida befragt; das Modell hat das richtig gesehen. Die Einwände an den Respondent (fehlender Einspruch) stützen eher den Petitioner."
+ },
+ "93": {
+  "summary_pet": "Deutlich gegen die Position des Petitioners: Implied-consent-Gesetze seien der Sinn der Sache, Fahren sei ein Privileg mit Bedingungen; was wäre falsch an einer unterschriebenen Einwilligung bei der Führerscheinprüfung? \"Diese Liste an Schreckensszenarien überzeugt mich nicht.\"",
+  "summary_resp": "Wohlwollend, teils scherzhaft: Eine Zurückverweisung an das Landesgericht würde nur wieder ein 3:2 bringen; \"Sie hätten doch ziemlich gute Beweise\" (Gelächter). Warum ist das keine Einwilligung, wenn es eine Bedingung fürs Fahren ist?",
+  "rationale_de": "Die Richter:in scheint mit dem Argument des Respondents zu sympathisieren, stellt Nachfragen und äußert Skepsis gegenüber der Position des Petitioners. Sie scheint auch über die möglichen Folgen des Arguments des Petitioners besorgt zu sein.",
+  "label": "Other",
+  "reason": "Ton und auch die Lesart des Modells zeigen klar zur Position des Respondents (Wisconsin); das Votum ist trotzdem als \"für Petitioner\" kodiert. Das spricht für ein Label nach Entscheidungsform (aufgehoben und zurückverwiesen)."
+ },
+ "94": {
+  "summary_pet": "Nur Sachfragen: Welche Vorgaben macht die SEC für die Schiedsverfahren? Wie werden die Schiedsrichter ausgewählt? Darf der Kläger einen auswählen?",
+  "summary_resp": "Kritisch: Ist das nicht im Wesen der Schiedsgerichtsbarkeit angelegt, und wusste der Kongress das nicht? Wenn ein bindender Vertrag besteht, müssen wir doch auf den Willen des Kongresses schauen. Der Solicitor General sagt, das Verzichtsverbot gelte nur für materielle Vorschriften – gibt es Materialien dazu?",
+  "rationale_de": "Die Fragen an den Petitioner konzentrieren sich auf Einzelheiten des Schiedsverfahrens, die Fragen an den Respondent gehen tiefer auf den Willen des Gesetzgebers und die weiteren Folgen ein. Das deutet auf mehr Sympathie für die Position des Respondents hin.",
+  "label": "Signal misread",
+  "reason": "Die tiefer gehenden Fragen an den Respondent sind Einwände gegen dessen Position; das Modell liest Tiefe als Sympathie. Votum für den Petitioner lesbar."
+ },
+ "95": {
+  "summary_pet": "Kurz und neutral: Ein Widerspruch innerhalb des Gerichtsbezirks? Absicht hängt auch davon ab, wie gut jemand schießt – wie viele Schüsse trafen?",
+  "summary_resp": "Sehr skeptisch: Vergleich mit der Vermutung bei Besitz von Diebesgut. Er spannte die Waffe gewohnheitsmäßig; er sagte, er sei \"lebenslang drin und habe nichts zu verlieren\" – passt das zu Ihrer Analyse seines Geisteszustands? \"Wie steht es mit dem zweiten Schuss?\"",
+  "rationale_de": "Die Fragen an den Anwalt des Respondents sind kritisch und bohrend und zeigen Skepsis gegenüber dessen Argument. Die Fragen an den Anwalt des Petitioners sind dagegen kurz und nicht konfrontativ.",
+  "label": "Signal misread",
+  "reason": "Die Begründung des Modells beschreibt den Austausch richtig (Skepsis gegenüber dem Respondent), die Vorhersage widerspricht ihr aber."
+ },
+ "96": {
+  "summary_pet": "Bohrend: Hatte das Ministerium immer diese Ansicht? Wann kam die Regelsetzung? Hätte es auch 100 % Beschränkungen verhängen dürfen? \"Wenn das nicht gesetzwidrig ist, erzwingt der Wortlaut Ihr Ergebnis nicht.\"",
+  "summary_resp": "Ebenfalls bohrend, eher zugunsten des Ministeriums: Welche Wirkung hat der Beschluss des Kongresses? Ist die Lesart des Ministeriums nicht zumindest vertretbar? Wenn keine Beschränkung die Branche retten kann, ist auch keine \"notwendig\".",
+  "rationale_de": "Die Fragen deuten darauf hin, dass die Richter:in dem Argument des Petitioners skeptisch gegenübersteht und nach Wegen sucht, die Position des Respondents zu bestätigen. Der Ton gegenüber dem Anwalt des Petitioners ist kritischer, was auf eine Neigung zum Respondent hindeutet.",
+  "label": "Tough on the winning side",
+  "reason": "Die Gewinnerseite (Petitioner) wird hart zum Wortlaut befragt; das Modell hat das gesehen, aber übersehen, dass die Fragen an den Respondent die Lesart des Petitioners als vertretbar stützen. Alternative: \"Signal falsch gelesen\"."
+ },
+ "97": {
+  "summary_pet": "Kurz und sachlich: Maßstab ist Vernünftigkeit; was genau geschah, als er ins Haus gebracht und gefesselt wurde?",
+  "summary_resp": "Kritisch: Der Vorteil von Belton sei eine klare Regel ohne die Nuancen, die Sie hinzufügen. Er war ein so \"frischer\" Insasse, wie es nur geht; auch in Belton saßen die Leute nicht mehr im Auto.",
+  "label": "Tough on the winning side",
+  "reason": "Derselbe Austausch wie Item 71: Die Gewinnerseite (Respondent) wird klar kritisch befragt. Alternative: \"Sonstiges\", falls das Votum nur die Entscheidungsform abbildet."
+ },
+ "98": {
+  "summary_pet": "Kritisch: Gibt es überhaupt eine Zuständigkeitsfrage, hatte das Berufungsgericht Zuständigkeit? Was, wenn die Lehrkraft aktiv teilgenommen hätte? Müsste die Schule dann auch \"Sons of Satan\" oder eine Neonazi-Gruppe zulassen?",
+  "summary_resp": "Eine prüfende Frage: Müssten wir beim Establishment-Test nicht objektiv fragen, was ein vernünftiger Schüler denken würde?",
+  "label": "Signal misread",
+  "reason": "Die kritischen Fragen (Zuständigkeit, Extremgruppen) gehen an den Petitioner, an den Respondent nur eine ruhige Frage. Das passt zu einem Votum für den Respondent. Mittlere Sicherheit; Alternative: \"Sonstiges\", falls die Entscheidung auf Zuständigkeit beruhte."
+ },
+ "99": {
+  "summary_pet": "Kritisch: Warum soll nur ein Polizeibericht journalistisch sein? Auch Fachzeitschriften sind Journalismus; \"ich sehe keinen Unterschied\".",
+  "summary_resp": "Ebenfalls kritisch: Welche Ausnahmen gibt es beim Informationsfreiheitsgesetz? Was verstehen Sie unter Journalismus – auch jemand mit einem Kopierer im Keller, der es in der Nachbarschaft verteilt?",
+  "rationale_de": "Die Richter:in scheint der engen Definition von Journalismus des Petitioners skeptisch gegenüberzustehen und sich mehr für das Argument des Respondents zu interessieren, dass die Ausnahmen des Informationsfreiheitsgesetzes weit auszulegen sind.",
+  "label": "Tough on the winning side",
+  "reason": "Die Gewinnerseite (Petitioner) wird kritisch zur Definition befragt; das Modell hat das gesehen. Allerdings ist die Kopierer-Frage an den Respondent eine ebenso scharfe Zuspitzung. Alternative: \"Kein erkennbarer Ton\"."
+ },
+ "100": {
+  "summary_pet": "Kritisch: Wenn wir uns auf die zugelassene Frage (Befugnis) beschränken – vertreten Sie dann nicht eine Position gegen die Interessen Ihres eigenen Mandanten? \"Das verwundert mich.\"",
+  "summary_resp": "Eine neutrale Hypothese: Wenn der Eighth Circuit gleich beim ersten Mal beide Anträge abgelehnt hätte, wie sähe der Fall dann aus?",
+  "label": "Signal misread",
+  "reason": "Die Verwunderung richtet sich gegen den Petitioner, an den Respondent geht nur eine neutrale Frage. Das spricht für ein Votum zum Respondent."
+ },
+ "101": {
+  "summary_pet": "Bruchstückhaft (13 Wörter): ... es aufheben. Es als Wrack liegen lassen. Ist es das?",
+  "summary_resp": "Kritisch: Das ist doch nicht die Grundlage unserer früheren Entscheidungen oder von Wilko? Wie sollen wir die Gesetze erkennen, bei denen Schiedsvereinbarungen gar nicht gelten sollen? Der Kongress sagt dazu nichts, und es gibt Hunderte Regulierungsgesetze.",
+  "rationale_de": "Die Fragen deuten auf Skepsis gegenüber der Position des Petitioners und den Wunsch hin, die Reichweite von Schiedsvereinbarungen zu begrenzen, was der Argumentation des Respondents entspricht.",
+  "label": "Signal misread",
+  "reason": "Die Kritik richtet sich gegen die Position des Respondents (keine Schiedsfähigkeit); das Modell schließt das Gegenteil. Der Text an den Petitioner ist kurz und unklar."
+ },
+ "102": {
+  "summary_pet": "Skeptisch: Das Verfahren wird seit langem so gehandhabt – dann wäre es 25 Jahre lang verfassungswidrig gewesen, ohne dass es jemand bemerkte? Was hat die Absprache damit zu tun? Dürfte nur der Staat bei Verstoß gegen einen Vergleich auf Missachtung klagen? \"Was ist Ihre stärkste Entscheidung? Gompers?\"",
+  "summary_resp": "Prüfend: Hätte der US Attorney einen Vergleich schließen können, der den Respondent bindet? Könnte jemand den Respondent binden, ohne dass er es weiß?",
+  "label": "Signal misread",
+  "reason": "Die deutlichere Skepsis gilt dem Petitioner (25 Jahre unbemerkt verfassungswidrig?); an den Respondent gehen prüfende Fragen. Das passt zu einem Votum für den Respondent. Mittlere Sicherheit; Alternative: \"Hart zur Gewinnerseite\"."
+ }
+}

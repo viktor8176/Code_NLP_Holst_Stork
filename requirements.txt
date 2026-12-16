@@ -1,0 +1,17 @@
+# Python 3.13; Installation: python -m pip install -r requirements.txt
+convokit==5.0.0
+pandas==3.1.0
+numpy==2.5.4
+pyarrow==26.0.0
+scikit-learn==1.9.1
+nltk==3.10.4
+matplotlib==3.11.2
+torch==2.14.1
+sentence-transformers==6.2.0
+transformers==5.20.2
+anthropic==2.3.0
+ollama==0.6.3
+python-dotenv==1.2.4
+notebook==7.6.3
+ipykernel==7.4.0
+nbconvert==7.17.2

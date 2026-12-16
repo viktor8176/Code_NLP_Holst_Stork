@@ -1,0 +1,502 @@
+{
+ "1": {
+  "summary": "Thomas Greene (Petitioner, Kalifornien) trägt vor. Justice White fragt nach (\"nur nach Landesrecht?\"); die markierte Frage, ob es einen Vergleich gab, beantwortet Greene direkt.",
+  "label": "petitioner",
+  "reason": "Greene spricht unmittelbar davor und antwortet direkt danach; die Frage gehört zu seinem Vortrag."
+ },
+ "2": {
+  "summary": "Brent Newton (Petitioner) trägt vor. Ginsburg fragt, ob der Angeklagte benachteiligt wurde; die markierte Äußerung (\"es gab keinen Einwand\") setzt das fort, Newton antwortet.",
+  "label": "petitioner",
+  "reason": "Fortsetzung des Dialogs mit Newton, der direkt antwortet."
+ },
+ "3": {
+  "summary": "Mary Carden (Petitioner) beginnt ihren Vortrag; eine Richter:in unterbricht: \"Wie sind Sie hierher gekommen? Haben Sie die Bundesfragen vorher gerügt?\" Carden antwortet.",
+  "label": "petitioner",
+  "reason": "Die Frage richtet sich eindeutig an Carden (\"Ms. Carden, before you go on\"), die antwortet."
+ },
+ "4": {
+  "summary": "Scalia im Dialog mit Drew Days (Respondent) über das Militärjustizsystem; die markierte Äußerung setzt die Argumentation fort, Days antwortet.",
+  "label": "respondent",
+  "reason": "Laufender Dialog mit Days, der direkt antwortet."
+ },
+ "5": {
+  "summary": "Richard League (Petitioner) spricht über \"novelty\" als Grund; White fragt nach Notwehr und Malice; die markierte Frage (gibt es eine Entscheidung zur Notwehr?) beantwortet League.",
+  "label": "petitioner",
+  "reason": "League antwortet direkt; laufender Dialog mit ihm."
+ },
+ "6": {
+  "summary": "Malcolm Stewart (Petitioner, Regierung) wird zum Markenrecht befragt; Breyer fragt: \"Was ist mit rassistischen Beleidigungen?\" Stewart antwortet.",
+  "label": "petitioner",
+  "reason": "Stewart spricht davor und danach; die Frage geht an ihn."
+ },
+ "7": {
+  "summary": "Scalia im Dialog mit Kenneth Flaxman (Petitioner) über 48 Stunden Haft für Bagatelldelikte; die markierte Äußerung (\"egal, was das Gericht in diesem Fall tut\") richtet sich an Flaxman.",
+  "label": "petitioner",
+  "reason": "Laufender Dialog mit Flaxman, der direkt antwortet."
+ },
+ "8": {
+  "summary": "Stephen Cribari (Petitioner) eröffnet; Rehnquist fragt, wie das Sachvorbringen der Regierung ins Spiel kam. Cribari antwortet.",
+  "label": "petitioner",
+  "reason": "Erste Frage an den gerade vortragenden Cribari, der antwortet."
+ },
+ "9": {
+  "summary": "Randolph Ortega (Respondent) wird von Ginsburg zu Verdugo befragt; Breyer schließt mit der Frage zur gemeinsam verwalteten Grenzrinne an; Ortega antwortet.",
+  "label": "respondent",
+  "reason": "Ortega spricht davor und antwortet danach."
+ },
+ "10": {
+  "summary": "Gerald Greiman (Respondent) wird von Rehnquist zur Zahl der erlaubten Schilder befragt; die markierte Frage (Begrenzung der Größe?) beantwortet Greiman.",
+  "label": "respondent",
+  "reason": "Laufender Dialog mit Greiman."
+ },
+ "11": {
+  "summary": "Joann Bour Stokes (Respondent) wird von Rehnquist gefragt, warum das Ohio Supreme Court keinen Ohio-Fall zitiert; markiert: \"Ist das nicht seltsam?\" Bour Stokes antwortet.",
+  "label": "respondent",
+  "reason": "Direkt an Bour Stokes gerichtet (\"Ms. Bour-Stokes\"), die antwortet."
+ },
+ "12": {
+  "summary": "Frank Dunham (Petitioner, Hamdi) eröffnet; O'Connor fragt nach Präzedenzfällen zu feindlichen Kombattanten in Kriegszeiten. Dunham antwortet.",
+  "label": "petitioner",
+  "reason": "Erste Frage an den vortragenden Dunham, der antwortet."
+ },
+ "13": {
+  "summary": "Adam Unikowsky (Petitioner) in der Erwiderung (rebuttal). Gorsuch fragt nach der Vermutung gegen Verdrängung; die markierte Ergänzung (\"andere Doktrin, ähnlicher Gedanke\") beantwortet Unikowsky.",
+  "label": "petitioner",
+  "reason": "Laufender Dialog mit Unikowsky, der direkt antwortet."
+ },
+ "14": {
+  "summary": "Paul Rashkind (Petitioner) erklärt, was der Dolmetscher gesagt haben soll; O'Connor fragt, ob ein Gericht das festgestellt hat. Rashkind antwortet \"Correct\".",
+  "label": "petitioner",
+  "reason": "Fortsetzung der Frage an Rashkind, der antwortet."
+ },
+ "15": {
+  "summary": "Henry Oechler (Petitioner, TWA) eröffnet; Blackmun wirft ein: \"Das ist doch eine gewisse Diskriminierung, oder?\" Oechler antwortet.",
+  "label": "petitioner",
+  "reason": "Unterbrechung des Vortrags von Oechler, der direkt antwortet."
+ },
+ "16": {
+  "summary": "Nancy Forster (Respondent) argumentiert zur Drogenmenge; Rehnquist fragt nach der Kombination mit den 763 Dollar im Handschuhfach. Forster antwortet.",
+  "label": "respondent",
+  "reason": "Laufender Dialog mit Forster."
+ },
+ "17": {
+  "summary": "David Mills (Petitioner) eröffnet; der Chief Justice unterbricht sofort und nimmt das \"especially\" als Zugeständnis. Mills antwortet.",
+  "label": "petitioner",
+  "reason": "Direkte Unterbrechung des Vortrags von Mills."
+ },
+ "18": {
+  "summary": "Michael Hobbs (Petitioner, Georgia) eröffnet; Blackmun fragt nach dem Grund, warum der Fall nicht vor die Grand Jury kam, und dann \"Das ist Atlanta, oder?\" Hobbs antwortet.",
+  "label": "petitioner",
+  "reason": "Laufender Dialog mit Hobbs."
+ },
+ "19": {
+  "summary": "Daniel Donovan (Petitioner) wird gefragt, warum die Regierung einer Stipulation zustimmen muss; Stevens: \"Ich verstehe diese Komplikation nicht\", gibt es eine Regel zur Anerkennung von Tatsachen? Donovan antwortet.",
+  "label": "petitioner",
+  "reason": "Donovan ist angesprochen (\"Mr. Donovan\") und antwortet."
+ },
+ "20": {
+  "summary": "Carel Hedlund (Petitioner) spricht über die Regeln zur Kostenerstattung; Rehnquist fragt, welche Vorschrift weit genug ist. Hedlund antwortet.",
+  "label": "petitioner",
+  "reason": "Laufender Dialog mit Hedlund."
+ },
+ "21": {
+  "summary": "Robert Tait (Appellant/Petitioner, Goodyear Atomic) eröffnet; Rehnquist fragt, ob das normale Arbeiterunfallrecht von Ohio für die Anlage gilt. Tait antwortet.",
+  "label": "petitioner",
+  "reason": "Direkt angesprochen (\"Mr. Tait\"), Tait antwortet."
+ },
+ "22": {
+  "summary": "Thomas Hungar (Respondent) beginnt nach dem Wechsel; Ginsburg hakt bei \"generally\" ein. Hungar antwortet.",
+  "label": "respondent",
+  "reason": "Angesprochen als \"Mr. Hungar\", der gerade vorträgt und antwortet."
+ },
+ "23": {
+  "summary": "Richard Sindel (Petitioner) erklärt die Strafe; White fragt, ob bei Wiederaufnahme keine Beweise zur Strafe nötig wären. Sindel antwortet.",
+  "label": "petitioner",
+  "reason": "Laufender Dialog mit Sindel."
+ },
+ "24": {
+  "summary": "Owen Walker (Petitioner) eröffnet; O'Connor bittet: \"Was ist die wörtliche Lesart? Erklären Sie das nochmal.\" Walker antwortet.",
+  "label": "petitioner",
+  "reason": "Direkte Frage an den vortragenden Walker."
+ },
+ "25": {
+  "summary": "Wechsel: McLees (Respondent) ist fertig, Mark Olive (Petitioner) beginnt seine Erwiderung. Souter fragt: \"Meinen Sie, wir sollten diese Frage entscheiden?\" Olive antwortet.",
+  "label": "petitioner",
+  "reason": "Die markierte Frage kommt nach dem Wechsel und knüpft an Olives Erwiderung an; Olive antwortet."
+ },
+ "26": {
+  "summary": "Gregory Katsas (Respondent, Staaten) zur Klagebefugnis der Staaten; Sotomayor: \"Ich bin etwas verwirrt\" – wie gibt die Medicaid-Klage Befugnis gegen das individuelle Mandat? Katsas antwortet.",
+  "label": "respondent",
+  "reason": "Laufender Dialog mit Katsas, der antwortet."
+ },
+ "27": {
+  "summary": "Harold Swafford (Respondent) im Dialog mit O'Connor über Bedingungen für Bergbau-Claims; die markierte Frage (\"Sie räumen also ein, dass der Staat weitere Bedingungen stellen darf?\") beantwortet Swafford mit \"Yes\".",
+  "label": "respondent",
+  "reason": "Laufender Dialog mit Swafford, der direkt antwortet."
+ },
+ "28": {
+  "summary": "Wechsel: Jonathan Hacker (Respondent) beginnt; Gorsuch unterbricht: \"Mr. Hacker, ... habe ich Sie falsch verstanden?\" Hacker antwortet.",
+  "label": "respondent",
+  "reason": "Direkt mit Namen angesprochen; Hacker antwortet."
+ },
+ "29": {
+  "summary": "Brent Appel (Petitioner) im Gespräch; Burger fragt: \"Haben wir nicht in Harris v. New York gesagt, dass das Recht auszusagen kein Recht zur Falschaussage umfasst?\" Appel antwortet.",
+  "label": "petitioner",
+  "reason": "Appel spricht davor und antwortet direkt."
+ },
+ "30": {
+  "summary": "Wechsel: Ivars Berzins (Respondent) beginnt; Scalia: \"Mr. Berzins, könnten die USA Ihren Mandanten zu etwas zwingen, das im Ausland strafbar ist?\" Berzins antwortet.",
+  "label": "respondent",
+  "reason": "Direkt mit Namen angesprochen."
+ },
+ "31": {
+  "summary": "Clayton Lilienstern (Respondent, Casino) erklärt die Lizenzübertragung; White fragt \"Und was passiert dann?\" Lilienstern antwortet.",
+  "label": "respondent",
+  "reason": "Laufender Dialog mit Lilienstern."
+ },
+ "32": {
+  "summary": "Jason Berger (Respondent) im Dialog mit White über die Auslegung des Ministers; markierte Nachfrage, Berger antwortet.",
+  "label": "respondent",
+  "reason": "Laufender Dialog mit Berger."
+ },
+ "33": {
+  "summary": "Carter Phillips (Petitioner) eröffnet; Sotomayor fragt, ob das Produkt außerhalb der USA erhältlich ist. Phillips antwortet.",
+  "label": "petitioner",
+  "reason": "Unterbrechung des Vortrags von Phillips, der antwortet."
+ },
+ "34": {
+  "summary": "Alan Stoler (Petitioner) im Dialog mit Sotomayor über Zusatzstrafen; markierte Bemerkung zur Identitätsdiebstahl-Strafe, Stoler antwortet.",
+  "label": "petitioner",
+  "reason": "Laufender Dialog mit Stoler."
+ },
+ "35": {
+  "summary": "Wechsel: John Renick (Respondent) argumentiert gegen die Theorie des Petitioners; Scalia: \"Er könnte sagen, das ist nicht meine Schuld, sondern die des Ministers\" – bezogen auf Renicks Beispiel. Renick antwortet.",
+  "label": "respondent",
+  "reason": "Reagiert auf Renicks Argument; Renick antwortet direkt."
+ },
+ "36": {
+  "summary": "Scott Keller (Respondent, Texas) zu den Briseno-Faktoren; Kennedy: \"Aber ist das nicht die Wirkung?\" Keller antwortet \"No\".",
+  "label": "respondent",
+  "reason": "Laufender Dialog mit Keller."
+ },
+ "37": {
+  "summary": "Joel Klein (Petitioner) in der Erwiderung liest aus dem Urteil vor; Rehnquist: Dieser Satz stützt Ihre Schlussfolgerung nicht. Klein antwortet.",
+  "label": "petitioner",
+  "reason": "Direkte Reaktion auf Kleins Zitat; Klein antwortet."
+ },
+ "38": {
+  "summary": "Eric Murphy (Petitioner, Ohio) eröffnet; Ginsburg fragt nach der Unterscheidung zwischen internen und externen Inkassostellen. Murphy antwortet.",
+  "label": "petitioner",
+  "reason": "Direkte Frage an den vortragenden Murphy."
+ },
+ "39": {
+  "summary": "Michael Dreeben (hier als Respondent geführt, Regierung) im Dialog mit dem Chief Justice über Kausalität; markiert: \"Meine Hypothese ist keine Gesamtkausalität.\" Dreeben antwortet.",
+  "label": "respondent",
+  "reason": "Laufender Dialog mit Dreeben, der laut Liste den Respondent vertritt."
+ },
+ "40": {
+  "summary": "Joseph Sellers (Respondent) im Dialog mit Breyer über die gemeinsame Rechtsfrage der Sammelklage; Sellers antwortet.",
+  "label": "respondent",
+  "reason": "Laufender Dialog mit Sellers."
+ },
+ "41": {
+  "summary": "Laufender Dialog: Lacovara (Respondent) spricht unmittelbar davor und antwortet direkt auf die markierte Äußerung.",
+  "label": "respondent",
+  "reason": "Lacovara ist das Gegenüber im Gespräch und antwortet direkt."
+ },
+ "42": {
+  "summary": "Laufender Dialog: Neuborne (Respondent) spricht unmittelbar davor und antwortet direkt auf die markierte Äußerung.",
+  "label": "respondent",
+  "reason": "Neuborne ist das Gegenüber im Gespräch und antwortet direkt."
+ },
+ "43": {
+  "summary": "Laufender Dialog: Zieve (Erwiderung) (Petitioner) spricht unmittelbar davor und antwortet direkt auf die markierte Äußerung.",
+  "label": "petitioner",
+  "reason": "Zieve (Erwiderung) ist das Gegenüber im Gespräch und antwortet direkt."
+ },
+ "44": {
+  "summary": "Laufender Dialog: Sloan (Petitioner) spricht unmittelbar davor und antwortet direkt auf die markierte Äußerung.",
+  "label": "petitioner",
+  "reason": "Sloan ist das Gegenüber im Gespräch und antwortet direkt."
+ },
+ "45": {
+  "summary": "Laufender Dialog: Bruck (Petitioner) spricht unmittelbar davor und antwortet direkt auf die markierte Äußerung.",
+  "label": "petitioner",
+  "reason": "Bruck ist das Gegenüber im Gespräch und antwortet direkt."
+ },
+ "46": {
+  "summary": "Laufender Dialog: Phillips (Petitioner) spricht unmittelbar davor und antwortet direkt auf die markierte Äußerung.",
+  "label": "petitioner",
+  "reason": "Phillips ist das Gegenüber im Gespräch und antwortet direkt."
+ },
+ "47": {
+  "summary": "Laufender Dialog: Olson (Erwiderung) (Petitioner) spricht unmittelbar davor und antwortet direkt auf die markierte Äußerung.",
+  "label": "petitioner",
+  "reason": "Olson (Erwiderung) ist das Gegenüber im Gespräch und antwortet direkt."
+ },
+ "48": {
+  "summary": "Laufender Dialog: Brasher (Petitioner) spricht unmittelbar davor und antwortet direkt auf die markierte Äußerung.",
+  "label": "petitioner",
+  "reason": "Brasher ist das Gegenüber im Gespräch und antwortet direkt."
+ },
+ "49": {
+  "summary": "Laufender Dialog: Rapawy (Petitioner) spricht unmittelbar davor und antwortet direkt auf die markierte Äußerung.",
+  "label": "petitioner",
+  "reason": "Rapawy ist das Gegenüber im Gespräch und antwortet direkt."
+ },
+ "50": {
+  "summary": "Laufender Dialog: Frederick (Respondent) spricht unmittelbar davor und antwortet direkt auf die markierte Äußerung.",
+  "label": "respondent",
+  "reason": "Frederick ist das Gegenüber im Gespräch und antwortet direkt."
+ },
+ "51": {
+  "summary": "Laufender Dialog: Levy (Respondent) spricht unmittelbar davor und antwortet direkt auf die markierte Äußerung.",
+  "label": "respondent",
+  "reason": "Levy ist das Gegenüber im Gespräch und antwortet direkt."
+ },
+ "52": {
+  "summary": "Laufender Dialog: Cattani (Petitioner) spricht unmittelbar davor und antwortet direkt auf die markierte Äußerung.",
+  "label": "petitioner",
+  "reason": "Cattani ist das Gegenüber im Gespräch und antwortet direkt."
+ },
+ "53": {
+  "summary": "Laufender Dialog: Graetz (Petitioner) spricht unmittelbar davor und antwortet direkt auf die markierte Äußerung.",
+  "label": "petitioner",
+  "reason": "Graetz ist das Gegenüber im Gespräch und antwortet direkt."
+ },
+ "54": {
+  "summary": "Laufender Dialog: Thomas (Respondent) spricht unmittelbar davor und antwortet direkt auf die markierte Äußerung.",
+  "label": "respondent",
+  "reason": "Thomas ist das Gegenüber im Gespräch und antwortet direkt."
+ },
+ "55": {
+  "summary": "Laufender Dialog: Wall (Respondent) spricht unmittelbar davor und antwortet direkt auf die markierte Äußerung.",
+  "label": "respondent",
+  "reason": "Wall ist das Gegenüber im Gespräch und antwortet direkt."
+ },
+ "56": {
+  "summary": "Burck Bailey (Petitioner) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. O'Connor fragt nach einem Antrag nach Rule 59; die markierte Äußerung ist nur ein bestätigendes \"Right.\"",
+  "label": "petitioner",
+  "reason": "Burck Bailey ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "57": {
+  "summary": "Seth Aronson (Petitioner) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Kagan: Hier scheitert die Sammelklage nur an einem ungeeigneten Hauptkläger.",
+  "label": "petitioner",
+  "reason": "Seth Aronson ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "58": {
+  "summary": "Rickey Moore (Respondent) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Nach dem Wechsel zu Moore fragt Stevens, ob das Kind im Verfahren eigens vertreten sein muss.",
+  "label": "respondent",
+  "reason": "Rickey Moore ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "59": {
+  "summary": "Drew Days (Petitioner) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Souter will an einem Beispiel verstehen, was die Begriffe bedeuten (Beweislast, Offenlegung).",
+  "label": "petitioner",
+  "reason": "Drew Days ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "60": {
+  "summary": "Jordan Rossen (Petitioner) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. O'Connor fragt, was die Gewerkschaft mit einem Mitglied täte, das die erhöhten Beiträge verweigert.",
+  "label": "petitioner",
+  "reason": "Jordan Rossen ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "61": {
+  "summary": "Lisa Eskow (Petitioner) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Kennedy fragt, ob die Zustimmung vor dem Handeln des Magistrate Judge vorliegen muss.",
+  "label": "petitioner",
+  "reason": "Lisa Eskow ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "62": {
+  "summary": "Richard Taranto (Petitioner) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Erwiderung; Rehnquist fragt: \"Steht das in Ihrer Petition?\"",
+  "label": "petitioner",
+  "reason": "Richard Taranto ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "63": {
+  "summary": "James Vail (Petitioner) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Erwiderung; Stevens fragt nach der eigenen Jury-Belehrung zur Verschwörung.",
+  "label": "petitioner",
+  "reason": "James Vail ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "64": {
+  "summary": "Mark Rotert (Petitioner) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Rehnquist hält ihm vor, er stelle die Prüfung der Harmlosigkeit weiter außer Reichweite als eine Tatfrage.",
+  "label": "petitioner",
+  "reason": "Mark Rotert ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "65": {
+  "summary": "Daniel Geyser (Petitioner) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Erwiderung; Sotomayor fragt, ob sein Mandant das dem Bezirksgericht vorgetragen hat.",
+  "label": "petitioner",
+  "reason": "Daniel Geyser ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "66": {
+  "summary": "Anthony Cardinale (Respondent) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Rehnquist fragt, ob abweichende Meinungen mehr gelten sollen als die Mehrheitsmeinung in Carlson v. Landon.",
+  "label": "respondent",
+  "reason": "Anthony Cardinale ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "67": {
+  "summary": "William Wessel (Petitioner) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Stevens fragt: \"Sie sagen also, die Feststellung ist offensichtlich falsch?\"",
+  "label": "petitioner",
+  "reason": "William Wessel ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "68": {
+  "summary": "Barbara Underwood (Petitioner) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Rehnquist äußert Zweifel, wie eine Spende eine Partei korrumpieren kann.",
+  "label": "petitioner",
+  "reason": "Barbara Underwood ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "69": {
+  "summary": "Christopher Wright (Petitioner) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Stevens: \"Mr. Wright, kann ich eine Frage vorab klären?\"",
+  "label": "petitioner",
+  "reason": "Christopher Wright ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "70": {
+  "summary": "James Colbert (Petitioner) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Ginsburg wendet ein, dass Strafschadensersatz nach Landesrecht nicht gedeckelt ist.",
+  "label": "petitioner",
+  "reason": "James Colbert ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "71": {
+  "summary": "Kathleen Sullivan (Respondent) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Kennedy: Ihr Antrag ist eng, aber Ihre Begründung ist weitreichend.",
+  "label": "respondent",
+  "reason": "Kathleen Sullivan ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "72": {
+  "summary": "Lewis Liman (Petitioner) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Kennedy greift Ginsburgs Punkt auf: Das Gesetz verwendet den Begriff \"accrual\".",
+  "label": "petitioner",
+  "reason": "Lewis Liman ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "73": {
+  "summary": "Kenneth Starr (Petitioner) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. White: Die begrenzte Zahl der Abgeordneten steht nicht in der Verfassung, oder?",
+  "label": "petitioner",
+  "reason": "Kenneth Starr ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "74": {
+  "summary": "Eric Feigin (Petitioner) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Ginsburg setzt zu einer Frage an; Feigin fährt mit seiner Antwort fort.",
+  "label": "petitioner",
+  "reason": "Eric Feigin ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "75": {
+  "summary": "J. David Breemer (Petitioner) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Erwiderung; Ginsburg: Der Respondent hat doch gesagt, es müsse um die Wahl gehen.",
+  "label": "petitioner",
+  "reason": "J. David Breemer ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "76": {
+  "summary": "Judy Clarke (Respondent) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Rehnquist fragt nach, ob sie gerade den Vorschlag der Judicial Conference paraphrasiert hat.",
+  "label": "respondent",
+  "reason": "Judy Clarke ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "77": {
+  "summary": "Paul Clement (Petitioner) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Kennedy: Das Landesgericht hätte die verfassungskonforme Auslegung dann nicht als Krücke.",
+  "label": "petitioner",
+  "reason": "Paul Clement ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "78": {
+  "summary": "Joel Klein (Respondent) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. White zur Begründung des Berufungsgerichts (Rule 11 und inhärente Befugnis).",
+  "label": "respondent",
+  "reason": "Joel Klein ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "79": {
+  "summary": "David Branson (Petitioner) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Burger: Beim Antrag auf directed verdict hat der Kläger alle Beweise schon vorgelegt.",
+  "label": "petitioner",
+  "reason": "David Branson ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "80": {
+  "summary": "Steven Rosenthal (Respondent) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Nach dem Wechsel fragt Scalia: Auf welche Ausnahme berufen Sie sich?",
+  "label": "respondent",
+  "reason": "Steven Rosenthal ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "81": {
+  "summary": "Glenn Warren (Respondent) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Nach dem Wechsel fragt Kennedy, ob er das ohne Einwand gegen die Jury-Belehrung überhaupt rügen darf.",
+  "label": "respondent",
+  "reason": "Glenn Warren ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "82": {
+  "summary": "Eric Rassbach (Petitioner) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Der Chief Justice: \"Ich muss es nicht entscheiden, aber Sie müssen antworten, weil ich gefragt habe\" (Gelächter).",
+  "label": "petitioner",
+  "reason": "Eric Rassbach ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "83": {
+  "summary": "Jeffrey Fisher (Petitioner) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Scalia fragt nach, wie viele Staaten Analysten tatsächlich als Zeugen laden.",
+  "label": "petitioner",
+  "reason": "Jeffrey Fisher ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "84": {
+  "summary": "Harney Stover (Respondent) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Souter fragt nach dem Anteil der Fälle mit beiderseitigem Verschulden.",
+  "label": "respondent",
+  "reason": "Harney Stover ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "85": {
+  "summary": "David Boies (Respondent) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Marshall: \"Was hätten Sie sonst noch?\", falls Lugar abgegrenzt würde.",
+  "label": "respondent",
+  "reason": "David Boies ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "86": {
+  "summary": "Matthew Findley (Petitioner) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Kagan setzt nur zur Anrede an (\"Mr. -- Mr.\") und stellt dann ihre Frage an ihn.",
+  "label": "petitioner",
+  "reason": "Matthew Findley ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "87": {
+  "summary": "Sheila Ginsberg Riesel (Respondent) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. White fragt, was gälte, wenn das Berufungsgericht weiter geprüft hätte.",
+  "label": "respondent",
+  "reason": "Sheila Ginsberg Riesel ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "88": {
+  "summary": "Michael Dreeben (Respondent) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Die markierte Äußerung ist nur ein \"Yeah.\" mitten in Gorsuchs Frage an Dreeben.",
+  "label": "respondent",
+  "reason": "Michael Dreeben ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "89": {
+  "summary": "William Hurd (Petitioner) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Souter: Sind Satzung und Schilder inhaltlich verschieden?",
+  "label": "petitioner",
+  "reason": "William Hurd ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "90": {
+  "summary": "Robert Friebert (Respondent) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Stewart bestätigt kurz (\"um ihre Wahlleute zu bestimmen, ja\").",
+  "label": "respondent",
+  "reason": "Robert Friebert ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "91": {
+  "summary": "Jeff Blackburn (Respondent) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Nach dem Wechsel fragt Rehnquist zur Beweisaufnahme in der Strafzumessungsverhandlung.",
+  "label": "respondent",
+  "reason": "Jeff Blackburn ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "92": {
+  "summary": "Timothy Dyk (Respondent) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Nach dem Wechsel fragt White, ob das Konkursgericht die Ausnahme abgelehnt hat.",
+  "label": "respondent",
+  "reason": "Timothy Dyk ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "93": {
+  "summary": "Alvin Shrago (Petitioner) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Erwiderung; Burger fragt: \"Alle Angelegenheiten der Indianer?\"",
+  "label": "petitioner",
+  "reason": "Alvin Shrago ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "94": {
+  "summary": "Paul Bator (Petitioner) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Burger fragt, ob es nicht darauf ankommt, was der Kongress prüfen lassen wollte.",
+  "label": "petitioner",
+  "reason": "Paul Bator ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "95": {
+  "summary": "Clifford Gardner (Petitioner) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Ginsburg wendet ein, es sei ein Fall mit nur einem Angeklagten gewesen.",
+  "label": "petitioner",
+  "reason": "Clifford Gardner ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "96": {
+  "summary": "Thomas Rutter (Respondent) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Nach dem Wechsel fragt Stevens nach einer möglichen Verteidigung (in pari delicto).",
+  "label": "respondent",
+  "reason": "Thomas Rutter ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "97": {
+  "summary": "Jeffrey Davidson (Respondent) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. O'Connor spricht ihn mit Namen an (\"Mr. Davidson\").",
+  "label": "respondent",
+  "reason": "Jeffrey Davidson ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "98": {
+  "summary": "Michael Dsida (Respondent) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. O'Connor hält ihm vor, dass die Vorinstanzen doch auf das Recht von Illinois geschaut haben.",
+  "label": "respondent",
+  "reason": "Michael Dsida ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "99": {
+  "summary": "Philip Koppe (Petitioner) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Erwiderung; Stevens: Nach dem anderen Gesetz wäre dieselbe Strafe möglich gewesen.",
+  "label": "petitioner",
+  "reason": "Philip Koppe ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ },
+ "100": {
+  "summary": "Drew Days (Petitioner) spricht unmittelbar vor der markierten Äußerung und antwortet direkt darauf. Scalia spricht ihn mit \"General Days\" an.",
+  "label": "petitioner",
+  "reason": "Drew Days ist das Gegenüber im laufenden Gespräch und antwortet direkt."
+ }
+}

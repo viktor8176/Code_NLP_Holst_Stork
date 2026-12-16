@@ -1,0 +1,170 @@
+{
+ "1": {
+  "summary_pet": "Kritisch: Ging es in dem zitierten Fall nicht um die Verteilung (teils bundesstaatlicher) Gelder? Hier gehe es um eine staatliche Verfahrensregel; \"Rosato und die anderen Fälle in Ihrem Schriftsatz lassen sich gut unterscheiden.\"",
+  "summary_resp": "Zwei kurze Fragen: Das war doch keine Sachentscheidung? Wie bringen sie die Gerichte dazu, das anzuordnen?",
+  "rationale_de": "Die Richter:in widerspricht dem Petitioner bei Rosato und nennt die zitierten Fälle abgrenzbar, was auf Skepsis gegenüber dessen Verdrängungstheorie hindeutet. Die Fragen an den Respondent sind milder und wirken klärend.",
+  "label": "Tough on the winning side",
+  "reason": "Die Seite, für die gestimmt wurde (Petitioner), wird kritisch konfrontiert; Claude hat das richtig gelesen, aber daraus das falsche Votum abgeleitet."
+ },
+ "2": {
+  "summary_pet": "Eher helfend: Wollen Sie mit dem Alles-oder-nichts-Argument stehen oder fallen, oder haben Sie ein weiteres? Warum muss es politische Rede sein – reicht nicht jede Rede, die jemand nicht mitfinanzieren will?",
+  "summary_resp": "Hart und ausführlich: Hypothese einer Umlage für teure Prozesse anderer Ortsgruppen; \"Wenn Sie das zugeben, brauchen Sie dann nicht einen Maßstab?\" Er verstehe nicht, warum sich die Gewerkschaft jeder Prüfung widersetzt; das Argument stelle das ganze Pooling-Konzept in Frage.",
+  "rationale_de": "Das ist Locke v. Karass. Die Richter:in setzt der Gewerkschaft (Respondent) hart zu, weil es keinen Maßstab für ein echtes Pooling gibt, und ist gegenüber den Petitioners (Nichtmitglieder) freundlich, was auf ein Votum für die Petitioners hindeutet (vermutlich Alito). Das Gericht entschied allerdings einstimmig für die Gewerkschaft.",
+  "label": "Friendly to the losing side",
+  "reason": "Die Fragen an die Seite, gegen die gestimmt wurde (Petitioner), bieten ihr ein weiteres Argument an; die Gewinnerseite wird hart befragt. Nach der Reihenfolge des Codebooks greift \"Freundlich zur Verliererseite\" vor \"Hart zur Gewinnerseite\". Alternative: \"Hart zur Gewinnerseite\". Auffällig: Claude erkennt den Fall und den Ausgang und sagt trotzdem das Gegenteil voraus."
+ },
+ "3": {
+  "summary_pet": "Kurz: Warum nicht eine pauschale Eilfall-Ausnahme (exigency) für alle Fälle mit bewusstlosen Fahrern?",
+  "summary_resp": "Sachliche, eher wohlwollende Fragen an Wisconsin: Gibt es in jedem County rund um die Uhr einen Richter? Was sind die praktischen Probleme, einen Beschluss zu bekommen? Gibt es Zahlen?",
+  "rationale_de": "Das ist Mitchell v. Wisconsin. Die Richter:in schlägt eine pauschale Eilfall-Regel für bewusstlose Fahrer vor und fragt Wisconsin (Respondent) nach den praktischen Problemen eines Beschlusses, was die Eilbedürftigkeit stützt. Das passt zu Kavanaugh, der sich der Mehrheitsmeinung für Wisconsin anschloss.",
+  "label": "Other",
+  "reason": "Der Ton (und Claudes Lesart) zeigt zur Position Wisconsins; das Votum ist aber als \"für Petitioner\" kodiert, vermutlich wegen der Entscheidungsform (aufgehoben und zurückverwiesen). Label-Artefakt."
+ },
+ "4": {
+  "summary_pet": "Sehr kritisch zur Regel des Staates: Wäre eine Vernehmung durch den Staatsanwalt selbst eine Verletzung? Was hält die Polizei ab, jeden Morgen in der Zelle vorbeizuschauen? \"Es gibt keinen Nachteil\"; \"eine ziemlich unsaubere vorbeugende Regel\".",
+  "summary_resp": "Prüfende Hypothese: Was müsste die Verteidigung tun, wenn eine Aussage zeigt, dass die Geschichte des Mandanten erlogen war? \"Warum kann dann das Gericht sie nicht berücksichtigen?\"",
+  "rationale_de": "Das ist Michigan v. Harvey; Michigan ist der Petitioner und will Aussagen, die unter Verletzung von Jackson gewonnen wurden, zur Erschütterung der Glaubwürdigkeit verwenden. Die Richter:in ist sehr skeptisch gegenüber der Regel des Staates (keine Abschreckung, \"ziemlich unsaubere vorbeugende Regel\"). Die Fragen an den Respondent sind eher erkundend. Das passt zu einer abweichenden Richter:in, vermutlich Kennedy oder Stevens, wobei Kennedy sich der Mehrheit anschloss; der Ton spricht für den Respondent.",
+  "label": "Tough on the winning side",
+  "reason": "Die Gewinnerseite (Petitioner) wird scharf kritisiert; die Hypothese an den Respondent stellt eher dessen Position in Frage. Claude hat den Ton richtig gelesen."
+ },
+ "5": {
+  "summary_pet": "Lang und hart: Kann ein Chapter-13-Plan eine reine Forderung gegen das Grundstück strecken oder kürzen? Der Kongress wollte diese Forderung erhalten – und Sie sagen, er wollte sie über zehn Jahre strecken? Man könne wie das Berufungsgericht sagen, \"Anspruch auf Zahlung\" meine Zahlung vom Schuldner, nicht aus dem Grundstück.",
+  "summary_resp": "Kurz, eher bestätigend: Das liegt doch an einer besonderen Vorschrift, oder? Die Sicherheit wird nicht entschuldet.",
+  "rationale_de": "Das ist Johnson v. Home State Bank. Die Richter:in setzt dem Petitioner hart zu, stützt die Sicht des Berufungsgerichts und meint, der Kongress habe den dinglichen Anspruch gerade erhalten, damit er nicht gestreckt wird. Diese Skepsis spricht für den Respondent, obwohl das Gericht am Ende für den Petitioner entschied.",
+  "label": "Tough on the winning side",
+  "reason": "Die Gewinnerseite (Petitioner) wird hart befragt; Claude hat das gesehen. Die kurze Frage an den Respondent ist eher bestätigend; Alternative: \"Freundlich zur Verliererseite\"."
+ },
+ "6": {
+  "summary_pet": "Eher stützend: \"Ich verstehe nicht ganz, warum Sie verlieren sollten\", wenn es beim Einbezug der beiden Gebiete einen diskriminierenden Zweck gab – das könne sich doch gar nicht auf das Wahlrecht auswirken. Danach Fragen zur Feststellung des Bezirksgerichts.",
+  "summary_resp": "Kritisch: Welche Entscheidung sagt, dass ein diskriminierender Zweck ohne mögliche Wirkung das Gesetz verletzt? Ist das die einzige? Faire Repräsentation sei nicht der Maßstab. Hat das Gericht überhaupt einen Zweck festgestellt?",
+  "rationale_de": "Das ist vermutlich City of Pleasant Grove v. United States (1987), der Fragende klingt nach Justice White. Er drängt den Respondent (die USA), ob ein diskriminierender Zweck ohne Wirkung gegen das Gesetz verstoßen kann, und deutet gegenüber dem Petitioner an, ein Zweck spiele keine Rolle – skeptisch gegenüber der reinen Zwecktheorie, obwohl White die Mehrheitsmeinung schrieb.",
+  "label": "Friendly to the losing side",
+  "reason": "Die Fragen an die Seite, gegen die gestimmt wurde (Petitioner), stützen deren Position; die Gewinnerseite wird kritisch befragt. Nach der Reihenfolge des Codebooks zuerst \"Freundlich zur Verliererseite\". Alternative: \"Hart zur Gewinnerseite\"."
+ },
+ "7": {
+  "summary_pet": "Kritisch: Wollen Sie später keine Harmlosigkeit geltend machen? Was ist an diesem Anspruch so besonders? \"Haben Sie nicht gerade gesagt, dass man nicht erkennen kann, ob...\"; der Erfolg führe nicht zwangsläufig zu verkürzter Haft.",
+  "summary_resp": "Ausführlich helfend: Formuliert für den Respondent das Argument (es braucht immer einen weiteren Schritt, also keine Zwangsläufigkeit im Sinne von Heck) – \"Reicht das nicht, damit Sie gewinnen?\"",
+  "rationale_de": "Die Richter:in liefert dem Respondent aktiv siegreiche Argumente (keine Zwangsläufigkeit, weiterer Schritt nötig) und drängt den Petitioner zur Harmlosigkeit, was auf Unterstützung für den Respondent hindeutet (Anspruch des Gefangenen nach §1983 nicht durch Heck ausgeschlossen).",
+  "label": "Friendly to the losing side",
+  "reason": "Die Fragen an die Seite, gegen die gestimmt wurde (Respondent), sind ausgesprochen unterstützend; Claude hat das richtig gelesen. Votum und Ton widersprechen sich; möglicherweise auch ein Label nach Entscheidungsform (Alternative: \"Sonstiges\")."
+ },
+ "8": {
+  "summary_pet": "Prüfende Fragen: Wurde die Empfehlung, gegen die Sie keinen Einwand erhoben haben, trotzdem vom Bezirksrichter neu geprüft? Spiegelt das Urteil das wider? Wollten Sie genau das überprüfen lassen?",
+  "summary_resp": "Nur eine kurze Klärung: Das war also ein Antrag vor dem Magistrate Judge.",
+  "rationale_de": "Das sieht nach Thomas v. Arn (1985) aus, wo das Gericht entschied, dass ein fehlender Einwand gegen den Bericht des Magistrate Judge die Berufungsprüfung ausschließen kann. Die bohrenden Fragen an den Petitioner deuten auf Skepsis hin, die Fragen an den Respondent waren milde Klärungen.",
+  "label": "Tough on the winning side",
+  "reason": "Die Gewinnerseite (Petitioner) wird prüfend und eher skeptisch befragt, an den Respondent nur eine Klärung. Wenig Text an den Respondent; Alternative: \"Kein erkennbarer Ton\"."
+ },
+ "9": {
+  "summary_pet": "Konstruktiv: Angenommen, es braucht einen Zusammenhang und hier gibt es ihn – welche anderen Fälle wollen Sie verfolgen? Wären Sie mit einem Ergebnis zufrieden, das einen vorhersehbaren, notwendigen Zusammenhang verlangt?",
+  "summary_resp": "Kritisch: \"Warum sollten wir dem zustimmen?\" Natürlich brauche es einen Zusammenhang, aber hier liege er vor (Beispiel Auto voller Sprengstoff, Schuss auf Polizisten). \"Was soll ich tun, wenn ich Ihr Argument nicht akzeptiere?\"",
+  "rationale_de": "Das ist United States v. Ressam. Die Richter:in meint, ein Zusammenhang sei nötig, liege hier aber vor, und widerspricht den Hypothesen des Respondents. Beide Fragelinien sprechen für die Regierung (Petitioner), wobei Breyer am Ende nur im Ergebnis zustimmte.",
+  "label": "Tough on the winning side",
+  "reason": "Die Seite, für die laut Label gestimmt wurde (Respondent), wird klar kritisch befragt; Claude hat den Ton richtig gelesen. Möglicherweise stimmt das Label nicht mit der inhaltlichen Position überein (Alternative: \"Sonstiges\")."
+ },
+ "10": {
+  "summary_pet": "Kritische Fragen an die CIA-Seite: Darf der Direktor gerichtliche Prüfung vermeiden, indem er keine Gründe nennt? Wollte der Kongress sogar Verfassungsklagen ausschließen? Danach ein langer Abschnitt, der wie die Antwort der Anwältin klingt (vermutlich falsch zugeordnet).",
+  "summary_resp": "Eine kurze Frage: Bei einer Klage gegen NSA oder CIA würden Sie doch zugeben, dass gerichtliche Prüfung ausgeschlossen ist?",
+  "rationale_de": "Das ist Webster v. Doe. Die Richter:in drängt die Regierung, ob Verfassungsklagen ausgeschlossen sind, und auf den Widerspruch zur Überprüfung nach Title VII, was auf Sympathie für den Respondent hindeutet. Die eine Frage an den Respondent zielte auf ein Zugeständnis und war nicht feindselig.",
+  "label": "Other",
+  "reason": "Wie im Fehler-Bogen (Item 18): Ein großer Teil des Texts an den Petitioner ist offensichtlich eine Anwaltsrede, die der Richter:in zugeordnet wurde (Datenfehler). Alternative: \"Hart zur Gewinnerseite\"."
+ },
+ "11": {
+  "summary_pet": "Sehr kritisch: Das Gesetz sagt nicht \"original and exclusive\"; bei FELA und §1983 entscheiden auch Staatsgerichte; Beispiel Unfall zwischen Venezuela und Holland auf hoher See; \"Haben Sie dann nicht Probleme mit Rodrigue, auf das Sie sich stützen?\"",
+  "summary_resp": "Kurz, eher stützend: Würde nicht die Rechtskraft (res judicata) das verhindern? Laut Sunshine Mining ist ein rechtskräftiger Fall abgeschlossen.",
+  "rationale_de": "Die Richter:in drängt den Petitioner wiederholt zur behaupteten ausschließlichen Bundeszuständigkeit, verweist auf das fehlende Wort \"exclusive\" und auf FELA und §1983 und stellt die Berufung auf Rodrigue in Frage. Die eine Frage an den Respondent war mild, was auf eine Neigung zur parallelen Zuständigkeit der Staatsgerichte und damit zum Respondent hindeutet.",
+  "label": "Tough on the winning side",
+  "reason": "Die Gewinnerseite (Petitioner) wird sehr kritisch befragt; Claude hat das richtig gelesen. Die kurze Frage an den Respondent ist eher stützend; Alternative: \"Freundlich zur Verliererseite\"."
+ },
+ "12": {
+  "summary_pet": "Prüfend: Wäre Schiedsgerichtsbarkeit nötig gewesen, wenn der Streit während der Laufzeit entstanden wäre? Die Entscheidung Nolde legt nahe, dass auch danach; der Solicitor General vertritt eine andere Position als Sie.",
+  "summary_resp": "Nur eine Frage: Schulden wir dem Board irgendeine Zurückhaltung (deference)?",
+  "rationale_de": "Das ist Litton Financial Printing v. NLRB (1991). Die Richter:in konfrontiert den Petitioner mit Nolde und der Gegenposition des Board und fragt den Respondent nur nach der Zurückhaltung, was auf eine Neigung zum Respondent hindeutet. Der Stil ähnelt O'Connor, die mit Stevens abwich; wegen weniger Fragen nur mittlere Sicherheit.",
+  "label": "Tough on the winning side",
+  "reason": "Die Gewinnerseite (Petitioner) bekommt die kritischen Fragen; an den Respondent nur eine neutrale Frage. Alternative: \"Kein erkennbarer Ton\"."
+ },
+ "13": {
+  "summary_pet": "Gemischt: \"Zeitungen wollen nicht die Öffentlichkeit bilden, sie wollen Zeitungen verkaufen.\" Fragen zum Verfahren in den Vorinstanzen: Hat Ihr Mandant dort Central Hudson akzeptiert? Was hat Central Hudson mit unseren Fällen zum Informationszugang zu tun?",
+  "summary_resp": "Kritisch: Dieser Fall erlaubte die Beschränkung – haben Sie einen, der sie verbietet? Die Beschränkung schütze die Festgenommenen vor Anwaltswerbung; \"Sie sehen kein öffentliches Interesse daran, diese Flut zu verringern?\" (Gelächter).",
+  "rationale_de": "Das ist LAPD v. United Reporting. Die Richter:in behandelt den Fall als Frage des Zugangs zu staatlichen Informationen statt als Beschränkung der Rede und widerspricht den Abgrenzungsversuchen des Respondents. Diese Sicht begünstigt den Petitioner (die Polizei); die Richter:in deutet sogar an, dessen Anwalt hätte es stärker vortragen können.",
+  "label": "Tough on the winning side",
+  "reason": "Die Seite, für die gestimmt wurde (Respondent), wird kritisch befragt; Claude hat den Ton richtig gelesen, das Votum der Person weicht davon ab."
+ },
+ "14": {
+  "summary_pet": "Kurz und sachlich: Maßstab ist Vernünftigkeit; was genau geschah, als er ins Haus gebracht und gefesselt wurde?",
+  "summary_resp": "Kritisch: Der Vorteil von Belton sei eine klare Regel ohne Ihre Nuancen; er war ein so \"frischer\" Insasse, wie es nur geht.",
+  "rationale_de": "Das sieht nach Florida v. Thomas aus: Florida als Petitioner will die klare Regel aus Belton auf einen Verdächtigen anwenden, der gerade aus dem Auto gestiegen war. Die Richter:in stellt die Nuancen des Respondents in Frage und betont, er sei ein so frischer Insasse gewesen wie nur möglich, was Floridas Position begünstigt; die Fragen an den Petitioner waren überwiegend sachlich.",
+  "label": "Tough on the winning side",
+  "reason": "Wie in den anderen Bögen (Item 71/97 bzw. 10): Die Gewinnerseite (Respondent) wird klar kritisch befragt. Alternative: \"Sonstiges\", falls das Votum nur die Entscheidungsform abbildet (z. B. Abweisung aus Zuständigkeitsgründen)."
+ },
+ "15": {
+  "summary_pet": "Überwiegend klärend: Lässt sich aus dem Brief erkennen, warum er so entschied? Fragen zu den Kategorien der Verdrängung (tatsächlich, möglicherweise verboten, bewusst frei gelassen) und zu Parker Robb; Hypothese eines Vertrags mit einem Vorgesetzten – \"Das ist absurd, finden Sie nicht?\"",
+  "summary_resp": "Kritisch: Eine \"seltsame Doktrin\", erst Bundesrechtsbehelfe auszuschöpfen; der Bundesbehörde und der Bundespolitik liege daran, dass andere sich heraushalten; \"Haben Sie einfach Klage erhoben in der Hoffnung, später Beweise zu finden?\"",
+  "rationale_de": "Das sieht nach Local 926, IUOE v. Jones (1983) aus, wo das Gericht die landesrechtliche Klage des Vorgesetzten für verdrängt hielt. Die Richter:in drängt den Respondent skeptisch zur Ausschöpfung, zum Bundesinteresse und zu fehlenden Beweisen, während die Fragen an den Petitioner trotz der Bemerkung \"absurd\" überwiegend klärend sind.",
+  "label": "Tough on the winning side",
+  "reason": "Die Seite, für die gestimmt wurde (Respondent), wird deutlich skeptischer befragt; Claude hat das richtig gesehen."
+ },
+ "16": {
+  "summary_pet": "Kritisch: Wie lange läuft die Bundesstrafe noch? Gilt dasselbe bei einem Gesetz für Wiederholungstäter? Welcher bundesrechtliche Verstoß liegt vor, wenn die früheren Urteile gültig sind? \"Ich verstehe nicht, warum das Ihr Argument nicht ausschließt.\"",
+  "summary_resp": "Ebenfalls kritisch: Folgt aus Ihrem Argument nicht, dass jeder Verweis auf eine frühere Verurteilung zur Habeas-Prüfung führt? In Tucker war die Verurteilung offensichtlich ungültig; das ist doch genau die Frage hier.",
+  "rationale_de": "Das scheint Maleng v. Cook zu sein. Die Richter:in setzt dem Respondent hart zu, Tucker stütze keine automatische Habeas-Prüfung früherer Verurteilungen, die bei der Strafzumessung erwähnt wurden; das begünstigt den Petitioner (den Staat). Die abschließende Bemerkung an den Petitioner ist eine Prüffrage, die Kritik am Respondent ist inhaltlich stärker.",
+  "label": "Tough on the winning side",
+  "reason": "Beide Seiten werden kritisch befragt, die Gewinnerseite (Respondent) besonders inhaltlich. Alternative: \"Sonstiges\", falls das Votum eine geteilte Entscheidung abbildet."
+ },
+ "17": {
+  "summary_pet": "Nachdenklich: Erlaubt Idaho überhaupt Gehaltsabzüge für irgendetwas? Wenn ja, braucht es eine Rechtfertigung für den Unterschied – \"ist dieser Fall nicht in etwas Einfachem verwirrt?\" Sollte man ihn nicht zurückverweisen, um die Fakten zu klären?",
+  "summary_resp": "Skeptisch zum Rahmen des Respondents: \"Ich habe das immer schwer verstanden\" – warum ein besonderer Test, wenn der Staat Tausende Tätigkeiten begrenzt (Geschworenenzimmer, Biologieunterricht)? Gilt strenge Prüfung immer, wenn der Staat sagt, hier darfst du kein Geld sammeln?",
+  "rationale_de": "Das scheint Ysursa v. Pocatello Education Ass'n zu sein. Breyer ist skeptisch gegenüber dem Rahmen der strengen Prüfung des Respondents und vergleicht das Verbot mit gewöhnlichen Grenzen staatlicher Tätigkeit, was den Staat begünstigt. Er brachte eine Zurückverweisung ins Spiel, stimmte am Ende aber im Ergebnis für den Petitioner.",
+  "label": "Tough on the winning side",
+  "reason": "Laut Label stimmte die Person für den Respondent, dessen Rahmen aber deutlich kritisiert wird. Möglicherweise bildet das Label eine teilweise abweichende Meinung ab (Alternative: \"Sonstiges\")."
+ },
+ "18": {
+  "summary_pet": "Skeptisch zum Antrag, Wilko aufzuheben: Was heißt \"heute nicht mehr anwendbar\", wenn nicht aufheben? Nicht jede Schiedsorganisation ist erstklassig – soll Wilko nur für Börsen-Schiedsverfahren fallen oder ganz? (Gelächter).",
+  "summary_resp": "Ebenfalls kritisch: \"Ist Sachverstand schädlich?\" Die Schiedsgremien seien wie normale Schiedsgerichte; \"Sie haben gezeigt, dass sie entweder damals oder heute falsch lagen\"; \"Können wir das gerichtsbekannt annehmen?\" (Gelächter).",
+  "rationale_de": "Das ist Rodriguez de Quijas v. Shearson (1989), wo das Gericht Wilko aufhob. Die Richter:in drängt den Petitioner (Kunden, die Wilko verteidigen), ob \"heute nicht anwendbar\" Aufhebung bedeutet, und kritisiert das Sachverstand-Argument des Respondents. Sie beschreibt aber die Grundlage von Wilko als Misstrauen gegen Schiedsverfahren und betont, der Kongress habe sachkundige Schiedsrichter vorgesehen – das spricht für die Aufhebung und damit für den Respondent (Shearson).",
+  "label": "Tough on the winning side",
+  "reason": "Derselbe Austausch wie im Fehler-Bogen (Item 28): Die Seite, für die gestimmt wurde (Petitioner), wird deutlich skeptisch befragt. Claude ordnet den Fall vermutlich falsch zu (Shearson v. McMahon statt Rodriguez), was die Parteirollen vertauscht."
+ },
+ "19": {
+  "summary_pet": "Mild: Was sagen Sie zum Argument der Gegenseite, die Gesetzgebungsgeschichte zeige auch Sorge um Empfänger von Sozialversicherung? Die Freistellung würde natürlich Kosten verursachen.",
+  "summary_resp": "Prüfend: Gibt es in den Materialien einen Hinweis, dass auch Geschwister mit Sozialversicherungsleistungen erfasst werden? Hat der Kongress das vielleicht gar nicht bedacht? \"Sie hätten klarere Worte verwenden können\" (Gelächter). Gilt der Zweck dann nicht auch für Geld von Großeltern oder eigene Einkünfte?",
+  "rationale_de": "Das sieht nach Sullivan v. Stroop (1990) aus. Die Richter:in (vermutlich Stevens) drängt den Respondent, der Kongress hätte klarer formulieren können und der Milderungszweck reiche zu weit. Gegenüber dem Petitioner verweist sie vor allem auf zusätzliche Kosten, was nach Sympathie für die Lesart der Regierung klingt. Das Gericht entschied für den Petitioner.",
+  "label": "Tough on the winning side",
+  "reason": "Die Gewinnerseite (Respondent) bekommt die prüfenden und kritischen Fragen. Die Fragen sind aber eher erkundend als ablehnend; Alternative: \"Kein erkennbarer Ton\"."
+ },
+ "20": {
+  "summary_pet": "Zuerst Fragen zur Fristwahrung, dann kritisch: Welche Alternative hatte das Gericht? Haften Staat und Schulbezirk gesamtschuldnerisch? \"Ihr Argument klingt so, als gebe es keine Steuerbefugnis, weil das Programm zu teuer ist.\"",
+  "summary_resp": "Ebenfalls kritisch: Das Bezirksgericht hat doch mehr getan. Hätte es nicht den Staat alle Kosten tragen lassen können? \"Der Positionswechsel des Staates ist nicht attraktiv, beantwortet aber nicht die Rechtsfrage.\"",
+  "rationale_de": "Das ist Missouri v. Jenkins (1990), die Fragende ist vermutlich Justice O'Connor. Sie fragt den Respondent, ob das Gericht statt einer Steuer den Staat hätte zahlen lassen können, was die direkte Steuer als unzulässig erscheinen lässt – passend zur Mehrheitsmeinung, die teils den Petitioner begünstigte. Sie drängt aber auch den Petitioner zur Zuständigkeit und zu Alternativen und schloss sich der Concurrence von Kennedy an; ihr Votum war gespalten.",
+  "label": "Tough on the winning side",
+  "reason": "Derselbe Austausch wie im Fehler-Bogen (Item 27): Beide Seiten werden kritisch befragt, die Gewinnerseite (Respondent) mit der Kernfrage nach einer milderen Alternative. Alternative: \"Sonstiges\" (gespaltenes Urteil)."
+ },
+ "21": {
+  "summary_pet": "Bruchstückhaft: Wenn die Bundesregierung der Auftraggeber ist und der Beamte der Beauftragte – wie ist das hier? Die Regel zu den Stockwerken sei eine Vorgabe des Arbeitgebers, steht aber nicht in der schriftlichen Richtlinie.",
+  "summary_resp": "Ausführlich prüfend: Wäre das auch bei einem staatlichen Gefängnis so? Behaupten Sie eine Praxis der Firma oder nur das Handeln eines Wärters? Warum soll die Symmetrie zum Staat statt zum Bund gelten? Ist der Rechtsbehelf nach Landesrecht nicht sogar besser, weil private Angestellte keine Immunität haben?",
+  "rationale_de": "Das ist Correctional Services Corp. v. Malesko. Die Richter:in drängt den Respondent zur Symmetrie mit dem Bureau of Prisons, zur Angemessenheit landesrechtlicher Rechtsbehelfe und zu Mängeln der Klageschrift, was den Petitioner stützt (keine Bivens-Klage gegen private Firmen). Das klingt nach Ginsburg, die abweichend stimmte, aber die Fragen wirken skeptischer gegenüber dem Respondent.",
+  "label": "Tough on the winning side",
+  "reason": "Die Seite, für die gestimmt wurde (Respondent), wird ausführlich und kritisch befragt; Claude hat das richtig gelesen, das Votum weicht davon ab. Einige Fragen sind aber eher klärend; Alternative: \"Kein erkennbarer Ton\"."
+ },
+ "22": {
+  "summary_pet": "Prüfend: Welche Fakten unterscheiden das Bundes- vom Staatsprotokoll – nur das neue medizinische Gutachten und die Abrechnungen? Auf welcher Abstraktionsebene bestimmt man, was \"der Anspruch\" ist?",
+  "summary_resp": "Eher kritisch: Die Abrechnungen waren doch nicht Teil des Protokolls im Staatsverfahren, auf dem die Entscheidung nach 2254(d)(1) beruhte, richtig?",
+  "rationale_de": "Das ist Cullen v. Pinholster. Die Richter:in drängt den Respondent, die Abrechnungen seien nicht Teil des staatlichen Protokolls, was dem Argument des Staates entspricht, dass die Prüfung auf das Staatsprotokoll beschränkt ist. Die Fragen an den Petitioner zur Abstraktionsebene klingen nach Kagan, insgesamt neigt die Person aber zum Staat.",
+  "label": "Tough on the winning side",
+  "reason": "Die kritischere Frage geht an die Gewinnerseite (Respondent); an den Petitioner eher offene Prüffragen. Wenig eindeutig; Alternative: \"Kein erkennbarer Ton\"."
+ },
+ "23": {
+  "summary_pet": "Nur eine milde Hypothese: Könnte Wisconsin beim Führerschein eine unterschriebene Einwilligung für den Fall der Bewusstlosigkeit verlangen?",
+  "summary_resp": "Sehr kritisch: Welche anerkannte Ausnahme vom Richtervorbehalt soll gelten? Liegt bei einem Bewusstlosen überhaupt eine Einwilligung vor? Ohne Unterschrift gebe es keine; die Logik breche beim bewusstlosen Fahrer zusammen. \"Wir sagen sonst auch nicht: Pech gehabt, selbst schuld\" (Gelächter).",
+  "rationale_de": "Das ist Mitchell v. Wisconsin. Die Richter:in (vermutlich Kagan) drängt Wisconsin hart, ob ein bewusstloser Fahrer überhaupt einwilligt, und verspottet die \"Pech gehabt\"-Logik, während sie dem Petitioner nur eine milde Hypothese stellt. Das spricht für ein Votum für den Petitioner Mitchell (Kagan schloss sich der abweichenden Meinung von Sotomayor an).",
+  "label": "Other",
+  "reason": "Der Ton zeigt klar zum Petitioner, und Claude hat das richtig gelesen; das Label sagt aber Respondent. Vermutlich ein Label nach Entscheidungsform (abweichende Meinung bei aufgehobener und zurückverwiesener Entscheidung)."
+ },
+ "24": {
+  "summary_pet": "Fragt, ob es nur um Tatsachen geht, welcher Prüfungsmaßstab gilt und ob es Beweise für die Feststellung des Gerichts gibt (Gefahr von Repressalien bei Offenlegung). Eher prüfend als feindselig.",
+  "summary_resp": "Ebenfalls Fragen zum Prüfungsmaßstab, dann deutlich sarkastisch zum Ausgabenargument: Wessen Interessen vertreten Sie? Finden Sie etwa keinen Vermieter, kein Hotelzimmer, keine Druckerei, weil diese belästigt werden könnten?",
+  "rationale_de": "Das ist Brown v. Socialist Workers '74 Campaign Committee. Die Richter:in (vermutlich White) ist skeptisch gegenüber dem Argument des Respondents zur Offenlegung von Ausgaben, verspottet die Idee, Drucker oder Vermieter ließen sich abschrecken, und fragt, ob das Gericht selbst urteilen darf. Das spricht für ein Votum für den Petitioner (Ohio), passend zu Whites teilweiser abweichender Meinung.",
+  "label": "Tough on the winning side",
+  "reason": "Derselbe Austausch wie im Fehler-Bogen (Items 3/11): Die Gewinnerseite (Respondent) bekommt die sarkastischen Fragen. Möglicherweise bildet das Label eine teilweise abweichende Meinung ab (Alternative: \"Sonstiges\")."
+ }
+}

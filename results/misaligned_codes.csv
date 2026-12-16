@@ -1,0 +1,41 @@
+case_id,justice,category,note
+2001_01-344,j__john_paul_stevens,Tone points to the vote,"""I have difficulty with saying it's so infrequent"" to the respondent"
+2019_18-938,j__john_g_roberts_jr,Tone points to the vote,"""I don't understand how you can unscramble that egg"" to the petitioner; procedural and polite to the respondent"
+2013_12-1493,j__sonia_sotomayor,Hard on both sides,
+2007_06-7517,j__samuel_a_alito_jr,Tone points to the vote,"sceptical to the petitioner; leading question to the respondent (""why shouldn't this be dealt with by further rulemaking"")"
+2015_14-1406,j__anthony_m_kennedy,Tough on the winning side,"""Can you cite me any proposition for that?"" to the side he votes for; one neutral question to the petitioner"
+2018_18-459,j__brett_m_kavanaugh,Other,"dismissed as improvidently granted, coded as a respondent vote; questions argue against the respondent's position"
+2000_00-391,j__william_h_rehnquist,Other,"dismissed for lack of jurisdiction, coded as a respondent vote; sceptical of the respondent's 'nuances'"
+2001_00-507,j__stephen_g_breyer,Tone points to the vote,"""why doesn't it all become clear?"" to the petitioner; working out the respondent's argument"
+2001_00-10666,j__stephen_g_breyer,Hard on both sides,long hypotheticals to both sides
+1985_85-1377,j__warren_e_burger,Tone points to the vote,"challenges to the petitioner; helps the respondent build the analogy (""is that your point?"")"
+2016_16-327,j__anthony_m_kennedy,Tough on the winning side,"""I just don't see how a trial judge can do that"" to the side he votes for"
+2011_10-1491,j__ruth_bader_ginsburg,Tough on the winning side,"exploratory to the petitioner; ""What happened to I.G. Farben?"" to the respondent; concurred only in the judgment"
+1998_98-149,j__william_h_rehnquist,Hard on both sides,"""you're in trouble"" to the petitioner, ""Doesn't your distinction offer some of the same problems?"" to the respondent"
+1996_95-1717,j__anthony_m_kennedy,Hard on both sides,
+1980_80-5303,j__byron_r_white,Tone points to the vote,"factual questions about the record to the petitioner; ""the letter doesn't constitute a determination of noncompliance, does it?"" to the respondent"
+1997_97-689,j__antonin_scalia,Hard on both sides,"""that's all irrelevant, isn't it"" vs. ""It comes out of their pockets"""
+2012_11-564,j__antonin_scalia,Tone points to the vote,"sceptical to the petitioner; tells the respondent it is ""misguided to concede"" too much, i.e. argues for a stronger version of its case"
+1992_91-6824,j__anthony_m_kennedy,Tone points to the vote,"""I just don't understand that fully ... a very elemental proposition"" to the petitioner"
+1995_94-1592,j__anthony_m_kennedy,Tone points to the vote,"""Why would they buy that little piece of the problem?"" to the petitioner; technical questions to the respondent"
+1985_84-1274,j__john_paul_stevens,Tone points to the vote,"""your regulation expands that concept rather dramatically"" to the petitioner"
+1986_85-1140,j__william_h_rehnquist,Tough on the winning side,"""Isn't that contrary to the Elgin case?"" to the side he votes for"
+1991_90-985,j__anthony_m_kennedy,Hard on both sides,
+1992_91-1594,j__sandra_day_oconnor,Hard on both sides,lone dissenter; presses both sides on the facial attack
+2015_14-1468,j__samuel_a_alito_jr,Other,"split judgment (breath tests allowed, blood tests not), coded as a petitioner vote; questions argue the State's position"
+2009_08-969,j__anthony_m_kennedy,Tone points to the vote,"""And you still say there's no proximate cause?"" to the petitioner; ""I gave you a way to differentiate this case"" to the respondent"
+2017_16-961,j__john_g_roberts_jr,Hard on both sides,"""What is the big deal, though?"" vs. ""I guess I am doubting you"""
+1982_81-2101,j__sandra_day_oconnor,Tone points to the vote,"""Application of comity would satisfy all those concerns, however, wouldn't it?"" to the respondent"
+2007_134-orig,j__john_paul_stevens,Hard on both sides,
+1987_86-637,j__antonin_scalia,Tough on the winning side,"""You'd rather have the whole loaf"" to the side he votes for; partly agreeable to the respondent"
+2003_03-221,j__sandra_day_oconnor,Tone points to the vote,"pressed on scope, but ""that's just manufacturing something"" to the respondent"
+2009_08-769,j__anthony_m_kennedy,Hard on both sides,
+1982_81-2125,j__john_paul_stevens,Hard on both sides,
+2015_14-1468,j__john_g_roberts_jr,Other,"split judgment (breath tests allowed, blood tests not), coded as a petitioner vote"
+2004_03-674,j__stephen_g_breyer,Tone points to the vote,"""They'll live with the penguins?"" to the respondent; ""It helps you quite a lot"" to the petitioner"
+2008_07-869,j__samuel_a_alito_jr,Tone points to the vote,leading questions to both sides that favour the petitioner's position
+1994_94-286,j__william_h_rehnquist,Hard on both sides,
+1988_87-1061,j__william_h_rehnquist,Hard on both sides,
+1980_79-814,j__potter_stewart,No discernible tone,clarifying questions about Rule 68 to both sides
+2018_18-15,j__john_g_roberts_jr,Other,"vacated and remanded, coded as a petitioner vote"
+1982_81-1114,j__byron_r_white,Tough on the winning side,"""Well, what did it do? ... Why doesn't it override 6(e)?"" to the side he votes for"

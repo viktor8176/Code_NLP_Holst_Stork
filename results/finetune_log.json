@@ -1,0 +1,24 @@
+{
+  "model": "nlpaueb/legal-bert-small-uncased",
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.666020284223994,
+      "val_balanced_accuracy": 0.6354010902297684,
+      "minutes": 74.45065423250199
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.6306406129937653,
+      "val_balanced_accuracy": 0.6435627979802583,
+      "minutes": 16.748269867897033
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.5722282547196117,
+      "val_balanced_accuracy": 0.6215583409619041,
+      "minutes": 19.115047669410707
+    }
+  ],
+  "chosen_epoch": 2
+}

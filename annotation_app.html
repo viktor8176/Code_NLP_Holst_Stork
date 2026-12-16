@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zweite Annotation</title>
+<style>
+  :root {
+    --bg: #f6f5f2; --panel: #ffffff; --ink: #1b1b1a; --muted: #62615c; --line: #e2e0da;
+    --accent: #2a6fd6; --accent-soft: #e6effc; --ok: #1b8a5a; --ok-soft: #e3f4ec;
+    --warn: #b4560f; --warn-soft: #fbeee2; --pet: #6b4bd6; --resp: #c0457a; --mark: #fff3b0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161615; --panel: #1f1f1e; --ink: #ecebe7; --muted: #a3a29c; --line: #34332f;
+      --accent: #6aa3ff; --accent-soft: #1e2b40; --ok: #4cc28c; --ok-soft: #173326;
+      --warn: #f0a160; --warn-soft: #3a2817; --pet: #a993ff; --resp: #f08ab4; --mark: #4a4220;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 15px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  header { position: sticky; top: 0; z-index: 2; background: var(--panel); border-bottom: 1px solid var(--line);
+           display: flex; gap: 12px; align-items: center; padding: 10px 16px; flex-wrap: wrap; }
+  header h1 { font-size: 16px; margin: 0 12px 0 0; }
+  .tab { border: 1px solid var(--line); background: transparent; color: var(--ink); padding: 6px 12px;
+         border-radius: 999px; cursor: pointer; font: inherit; }
+  .tab.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .progress { margin-left: auto; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .layout { display: grid; grid-template-columns: 200px 1fr; gap: 16px; padding: 16px; max-width: 1400px;
+            margin: 0 auto; }
+  nav { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 8px;
+        max-height: calc(100vh - 90px); overflow: auto; position: sticky; top: 70px; }
+  nav button { display: flex; width: 100%; gap: 8px; align-items: center; border: 0; background: transparent;
+               color: var(--ink); padding: 5px 8px; border-radius: 6px; cursor: pointer; font: inherit;
+               font-size: 13px; text-align: left; }
+  nav button.current { background: var(--accent-soft); }
+  .dot { width: 9px; height: 9px; border-radius: 50%; border: 1.5px solid var(--muted); flex: none; }
+  .dot.done { background: var(--ok); border-color: var(--ok); }
+  main { min-width: 0; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px;
+          margin-bottom: 14px; }
+  .intro { color: var(--muted); }
+  .meta { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 0; }
+  .chip { border: 1px solid var(--line); border-radius: 999px; padding: 2px 10px; font-size: 13px; }
+  .chip.vote { border-color: var(--ok); color: var(--ok); font-weight: 600; }
+  h2 { font-size: 18px; margin: 0; }
+  h3 { font-size: 14px; margin: 0 0 6px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+  .sides { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .side { border-top: 3px solid var(--line); padding-top: 8px; }
+  .side.pet { border-color: var(--pet); }
+  .side.resp { border-color: var(--resp); }
+  .side .who { font-weight: 600; }
+  .side .won { color: var(--ok); font-size: 13px; font-weight: 600; margin-left: 6px; }
+  .text { white-space: pre-wrap; font-size: 14px; max-height: 420px; overflow: auto; }
+  .summary p { margin: 0 0 8px; }
+  .context { font: 13.5px/1.5 ui-monospace, "Cascadia Mono", Consolas, monospace; white-space: pre-wrap; }
+  .context .line { padding: 2px 6px; border-radius: 4px; }
+  .context .target { background: var(--mark); font-weight: 600; }
+  .options { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 8px; }
+  .opt { text-align: left; border: 1.5px solid var(--line); background: transparent; color: var(--ink);
+         border-radius: 8px; padding: 9px 11px; cursor: pointer; font: inherit; }
+  .opt:hover { border-color: var(--accent); }
+  .opt .k { display: inline-block; min-width: 18px; color: var(--muted); font-size: 12px; }
+  .opt .l { font-weight: 600; }
+  .opt .en { color: var(--muted); font-size: 12px; }
+  .opt .h { display: block; color: var(--muted); font-size: 13px; margin-top: 3px; }
+  .opt.chosen { border-color: var(--accent); background: var(--accent-soft); }
+  .opt.suggested { box-shadow: inset 0 0 0 1px var(--warn); }
+  .suggestion { border-left: 4px solid var(--warn); background: var(--warn-soft); padding: 10px 12px;
+                border-radius: 6px; margin-top: 12px; }
+  .suggestion.agree { border-color: var(--ok); background: var(--ok-soft); }
+  .suggestion .lab { font-weight: 600; }
+  .hidden-note { color: var(--muted); font-size: 13px; margin-top: 10px; }
+  .linkbtn { background: none; border: 0; color: var(--accent); cursor: pointer; padding: 0; font: inherit;
+             text-decoration: underline; }
+  textarea { width: 100%; min-height: 54px; border: 1px solid var(--line); border-radius: 6px; padding: 8px;
+             background: transparent; color: var(--ink); font: inherit; }
+  .nav { display: flex; gap: 8px; justify-content: space-between; }
+  .btn { border: 1px solid var(--line); background: var(--panel); color: var(--ink); padding: 8px 14px;
+         border-radius: 8px; cursor: pointer; font: inherit; }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  details summary { cursor: pointer; color: var(--muted); }
+  .saved { color: var(--ok); font-size: 13px; margin-left: 8px; }
+  @media (max-width: 860px) {
+    .layout { grid-template-columns: 1fr; padding: 10px 16px; }
+    nav { position: static; max-height: 160px; display: flex; flex-wrap: wrap; gap: 4px; }
+    nav button { width: auto; }
+    .sides { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Zweite Annotation</h1>
+  <div id="tabs"></div>
+  <div class="progress" id="progress"></div>
+</header>
+<div class="layout">
+  <nav id="list"></nav>
+  <main id="main"><div class="card">Lade …</div></main>
+</div>
+<script>
+const state = { sheet: null, data: null, idx: 0 };
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+async function loadSheets() {
+  const sheets = await (await fetch("/api/sheets")).json();
+  $("#tabs").innerHTML = sheets.filter((s) => s.exists).map((s) =>
+    `<button class="tab" data-sheet="${s.name}">${esc(s.title)}</button>`).join(" ");
+  document.querySelectorAll(".tab").forEach((b) => b.onclick = () => openSheet(b.dataset.sheet));
+  let saved = null;
+  try { saved = JSON.parse(localStorage.getItem("annot-pos") || "null"); } catch (e) {}
+  openSheet(saved?.sheet && sheets.some((s) => s.name === saved.sheet && s.exists) ? saved.sheet
+            : sheets.find((s) => s.exists).name, saved?.idx);
+}
+
+async function openSheet(name, idx) {
+  state.sheet = name;
+  state.data = await (await fetch(`/api/sheet/${name}`)).json();
+  const items = state.data.items;
+  const firstOpen = items.findIndex((it) => !it[state.data.field]);
+  state.idx = Number.isInteger(idx) && idx < items.length ? idx : Math.max(0, firstOpen);
+  document.querySelectorAll(".tab").forEach((b) => b.classList.toggle("active", b.dataset.sheet === name));
+  render();
+}
+
+function remember() {
+  try { localStorage.setItem("annot-pos", JSON.stringify({ sheet: state.sheet, idx: state.idx })); } catch (e) {}
+}
+
+function revealed(it) {
+  return Boolean(it[state.data.field]) || it.suggestion_seen_first === "yes";
+}
+
+function render() {
+  const { items, field } = state.data;
+  const done = items.filter((it) => it[field]).length;
+  $("#progress").textContent = `${done} / ${items.length} entschieden`;
+  $("#list").innerHTML = items.map((it, i) =>
+    `<button class="${i === state.idx ? "current" : ""}" data-i="${i}">
+       <span class="dot ${it[field] ? "done" : ""}"></span>Item ${esc(it.item)}</button>`).join("");
+  document.querySelectorAll("#list button").forEach((b) => b.onclick = () => go(Number(b.dataset.i)));
+  $("#list .current")?.scrollIntoView({ block: "nearest" });
+  $("#main").innerHTML = renderItem(items[state.idx]);
+  bindItem(items[state.idx]);
+  remember();
+}
+
+function sideBlock(cls, label, won, words, text, summary) {
+  return `<div class="side ${cls}">
+    <div><span class="who">An ${label}</span>${won ? '<span class="won">✓ Votum für diese Seite</span>' : ""}
+      <span class="chip">${esc(words)} Wörter</span></div>
+    ${summary ? `<div class="summary"><h3 style="margin-top:8px">Zusammenfassung (Deutsch)</h3><p>${esc(summary)}</p></div>` : ""}
+    <details ${summary ? "" : "open"}><summary>Originaltext</summary><div class="text">${esc(text) || "<em>— nichts —</em>"}</div></details>
+  </div>`;
+}
+
+function renderItem(it) {
+  const d = state.data, s = it._suggestion || {};
+  let head = `<div class="card"><p class="intro">${esc(d.intro)}</p>
+    <h2>Item ${esc(it.item)} von ${d.items.length}</h2><div class="meta">`;
+  if (it.method) head += `<span class="chip">Methode: ${esc(it.method)}</span>`;
+  if (it.voted_for) head += `<span class="chip vote">Votum: für ${it.voted_for === "petitioner" ? "Petitioner" : "Respondent"}</span>`;
+  if (it.n_minority) head += `<span class="chip">Minderheit: ${esc(it.n_minority)} (0 = einstimmig)</span>`;
+  if (it.case_id) head += `<span class="chip">Fall ${esc(it.case_id)}</span>`;
+  head += `</div></div>`;
+
+  let body = "";
+  if (state.sheet === "addressee") {
+    const lines = String(it.context || "").split("\n").map((l) =>
+      `<div class="line ${l.startsWith(">>>") ? "target" : ""}">${esc(l)}</div>`).join("");
+    body = `<div class="card"><h3>Anwält:innen</h3><p>${esc(it.advocates)}</p>
+      ${s.summary ? `<h3>Zusammenfassung (Deutsch)</h3><p>${esc(s.summary)}</p>` : ""}
+      <details open><summary>Gesprächsausschnitt (Original)</summary><div class="context">${lines}</div></details></div>`;
+  } else {
+    let rationale = "";
+    if (it.rationale) {
+      rationale = `<div class="card"><h3>Begründung des Modells (${esc(it.method)})</h3><p>${esc(it.rationale)}</p>
+        ${s.rationale_de ? `<p><em>Deutsch:</em> ${esc(s.rationale_de)}</p>` : ""}</div>`;
+    }
+    body = rationale + `<div class="card"><div class="sides">
+      ${sideBlock("pet", "Petitioner", it.voted_for === "petitioner", it.n_words_pet, it.text_pet, s.summary_pet)}
+      ${sideBlock("resp", "Respondent", it.voted_for === "respondent", it.n_words_resp, it.text_resp, s.summary_resp)}
+    </div></div>`;
+  }
+
+  const chosen = it[d.field], show = revealed(it);
+  const opts = d.options.map((o, i) => `<button class="opt ${chosen === o.value ? "chosen" : ""}
+      ${show && s.label === o.value ? "suggested" : ""}" data-v="${esc(o.value)}">
+      <span class="k">${i + 1}</span><span class="l">${esc(o.label)}</span> <span class="en">(${esc(o.value)})</span>
+      <span class="h">${esc(o.help)}</span></button>`).join("");
+  let sugg = "";
+  if (show && s.label) {
+    const lab = d.options.find((o) => o.value === s.label);
+    const agree = chosen && chosen === s.label;
+    sugg = `<div class="suggestion ${agree ? "agree" : ""}">
+      <div class="lab">Voreinschätzung Claude: ${esc(lab ? lab.label : s.label)} ${agree ? "— stimmt mit deiner Wahl überein" : ""}</div>
+      <div>${esc(s.reason || "")}</div>
+      ${it[d.field + "_blind"] ? `<div class="hidden-note">Deine blinde Wahl: ${esc(it[d.field + "_blind"])}</div>` : ""}</div>`;
+  } else if (!show) {
+    sugg = `<div class="hidden-note">Die Voreinschätzung von Claude wird aufgedeckt, sobald du gewählt hast.
+      <button class="linkbtn" id="peek">Jetzt schon aufdecken</button> (dieses Item zählt dann nicht zur blinden Übereinstimmung)</div>`;
+  }
+  const decide = `<div class="card"><h3>Deine Entscheidung</h3><div class="options">${opts}</div>${sugg}
+    <h3 style="margin-top:14px">Notiz (optional)</h3><textarea id="note">${esc(it.note)}</textarea>
+    <span class="saved" id="saved"></span></div>`;
+  const nav = `<div class="nav"><button class="btn" id="prev">← Zurück</button>
+    <button class="btn primary" id="next">Weiter →</button></div>`;
+  return head + body + decide + nav;
+}
+
+function bindItem(it) {
+  document.querySelectorAll(".opt").forEach((b) => b.onclick = () => choose(it, b.dataset.v));
+  $("#prev").onclick = () => go(state.idx - 1);
+  $("#next").onclick = () => go(state.idx + 1);
+  $("#note").onchange = () => { it.note = $("#note").value; persist(it, {}); };
+  const peek = $("#peek");
+  if (peek) peek.onclick = () => { it.suggestion_seen_first = "yes"; persist(it, { seen_first: true }); render(); };
+}
+
+function choose(it, value) {
+  const f = state.data.field, extra = {};
+  if (!it[f] && !it[f + "_blind"] && it.suggestion_seen_first !== "yes") {
+    it[f + "_blind"] = value;
+    extra.blind = value;
+  }
+  it[f] = value;
+  it.note = $("#note").value;
+  persist(it, extra);
+  render();
+}
+
+async function persist(it, extra) {
+  const body = { item: it.item, value: it[state.data.field] || "", note: it.note || "", ...extra };
+  const r = await fetch(`/api/save/${state.sheet}`, { method: "POST", body: JSON.stringify(body) });
+  const el = $("#saved");
+  if (el) el.textContent = r.ok ? "gespeichert" : "Fehler beim Speichern!";
+}
+
+function go(i) {
+  const n = state.data.items.length;
+  if (i < 0 || i >= n) return;
+  state.idx = i;
+  render();
+  window.scrollTo({ top: 0 });
+}
+
+document.addEventListener("keydown", (e) => {
+  if (e.target.tagName === "TEXTAREA") return;
+  if (e.key === "ArrowRight") go(state.idx + 1);
+  else if (e.key === "ArrowLeft") go(state.idx - 1);
+  else if (/^[1-9]$/.test(e.key)) {
+    const o = state.data.options[Number(e.key) - 1];
+    if (o) choose(state.data.items[state.idx], o.value);
+  }
+});
+
+loadSheets();
+</script>
+</body>
+</html>
